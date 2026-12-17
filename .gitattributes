@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.zip binary
+*.png binary
+*.pdf binary
+*.jsonl -text
+studies/retrieval_audit/confirmation_analysis.json -text
+studies/retrieval_audit/EVIDENCE_LOCK.json -text
+studies/retrieval_audit/demo/*.js -text
+studies/source_authority/study1/*.json -text

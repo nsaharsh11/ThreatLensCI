@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+strengthening_run/
+tmp/
+.env
+response_audit.csv
+*_key.csv
+author_key_DO_NOT_SEND/

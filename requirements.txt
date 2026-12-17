@@ -1,0 +1,4 @@
+# Core offline replay, governance, quorum verification, and unittest suites use Python standard library only.
+# Optional dependencies below are only needed for regenerating PDF figures or running via pytest.
+matplotlib>=3.8
+pytest>=8.0

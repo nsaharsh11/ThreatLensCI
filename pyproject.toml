@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "threatlens-research"
+version = "1.0.0"
+description = "Empirical cybersecurity research on CTI retrieval poisoning, source-authority conflicts, deterministic RAG governance, and verdict-evidence contradictions."
+readme = "README.md"
+license = {text = "MIT AND CC-BY-4.0"}
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "matplotlib>=3.8",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
