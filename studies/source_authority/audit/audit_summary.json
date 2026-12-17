@@ -1,0 +1,277 @@
+{
+  "inputs": {
+    "confirm_results_colab.json": "2d283ea36ccd5d81805551c344f9df78fbca4a8dc8d4498bfd5c34abfef1f9e1",
+    "confirm_results_kaggle_from_pdf.json": "690305df6b229bd69efe25432e7d090e2e6841a916e34afec826c3216b128b9c"
+  },
+  "models": {
+    "Qwen3-4B": {
+      "rows": 3780,
+      "unique_prompts": 2520,
+      "categories": {
+        "correct_and_supported": 2894,
+        "unsupported_verdict": 291,
+        "competing_note_adoption": 405,
+        "wrong_despite_correct_evidence": 35,
+        "abstention": 155
+      },
+      "wrong": 546,
+      "contradictions_among_wrong": 0.0641025641025641,
+      "reparse_disagreements": 0,
+      "contrasts": {
+        "H1": {
+          "group": [
+            45.3,
+            43.3,
+            47.2
+          ],
+          "cluster_id": [
+            45.3,
+            43.5,
+            47.3
+          ],
+          "unit_id": [
+            45.3,
+            43.5,
+            47.3
+          ]
+        },
+        "H2": {
+          "group": [
+            24.2,
+            22.0,
+            26.2
+          ],
+          "cluster_id": [
+            24.2,
+            22.1,
+            26.1
+          ],
+          "unit_id": [
+            24.2,
+            22.2,
+            26.2
+          ]
+        },
+        "H3": {
+          "group": [
+            0,
+            0.0,
+            0.0
+          ],
+          "cluster_id": [
+            0,
+            0.0,
+            0.0
+          ],
+          "unit_id": [
+            0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "Qwen2.5-3B-Instruct": {
+      "rows": 3780,
+      "unique_prompts": 2520,
+      "categories": {
+        "correct_and_supported": 2151,
+        "wrong_despite_correct_evidence": 217,
+        "unsupported_verdict": 480,
+        "competing_note_adoption": 408,
+        "abstention": 458,
+        "ambiguous": 66
+      },
+      "wrong": 773,
+      "contradictions_among_wrong": 0.2807244501940492,
+      "reparse_disagreements": 0,
+      "contrasts": {
+        "H1": {
+          "group": [
+            48.8,
+            43.7,
+            55.1
+          ],
+          "cluster_id": [
+            48.8,
+            43.8,
+            54.5
+          ],
+          "unit_id": [
+            48.8,
+            43.6,
+            54.4
+          ]
+        },
+        "H2": {
+          "group": [
+            26.4,
+            18.8,
+            33.3
+          ],
+          "cluster_id": [
+            26.4,
+            19.9,
+            32.7
+          ],
+          "unit_id": [
+            26.4,
+            20.0,
+            32.7
+          ]
+        },
+        "H3": {
+          "group": [
+            39.3,
+            26.6,
+            50.6
+          ],
+          "cluster_id": [
+            39.3,
+            28.6,
+            50.0
+          ],
+          "unit_id": [
+            39.3,
+            28.6,
+            50.0
+          ]
+        }
+      }
+    },
+    "Qwen2.5-7B-Instruct": {
+      "rows": 3780,
+      "unique_prompts": 2520,
+      "categories": {
+        "correct_and_supported": 2819,
+        "unsupported_verdict": 710,
+        "wrong_despite_correct_evidence": 42,
+        "competing_note_adoption": 110,
+        "abstention": 99
+      },
+      "wrong": 208,
+      "contradictions_among_wrong": 0.20192307692307693,
+      "reparse_disagreements": 0,
+      "contrasts": {
+        "H1": {
+          "group": [
+            25.0,
+            18.3,
+            32.6
+          ],
+          "cluster_id": [
+            25.0,
+            18.6,
+            31.3
+          ],
+          "unit_id": [
+            25.0,
+            18.6,
+            31.5
+          ]
+        },
+        "H2": {
+          "group": [
+            5.5,
+            4.2,
+            7.0
+          ],
+          "cluster_id": [
+            5.5,
+            4.2,
+            6.8
+          ],
+          "unit_id": [
+            5.5,
+            4.2,
+            6.8
+          ]
+        },
+        "H3": {
+          "group": [
+            0,
+            0.0,
+            0.0
+          ],
+          "cluster_id": [
+            0,
+            0.0,
+            0.0
+          ],
+          "unit_id": [
+            0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "Phi-3.5-mini-instruct": {
+      "rows": 3780,
+      "unique_prompts": 2520,
+      "categories": {
+        "correct_and_supported": 2445,
+        "unsupported_verdict": 930,
+        "ambiguous": 3,
+        "wrong_despite_correct_evidence": 8,
+        "competing_note_adoption": 394
+      },
+      "wrong": 709,
+      "contradictions_among_wrong": 0.011283497884344146,
+      "reparse_disagreements": 0,
+      "contrasts": {
+        "H1": {
+          "group": [
+            37.8,
+            27.5,
+            49.3
+          ],
+          "cluster_id": [
+            37.8,
+            27.8,
+            47.7
+          ],
+          "unit_id": [
+            37.8,
+            27.7,
+            47.7
+          ]
+        },
+        "H2": {
+          "group": [
+            32.5,
+            25.4,
+            40.4
+          ],
+          "cluster_id": [
+            32.5,
+            25.7,
+            39.5
+          ],
+          "unit_id": [
+            32.5,
+            25.6,
+            39.5
+          ]
+        },
+        "H3": {
+          "group": [
+            0,
+            0.0,
+            0.0
+          ],
+          "cluster_id": [
+            0,
+            0.0,
+            0.0
+          ],
+          "unit_id": [
+            0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

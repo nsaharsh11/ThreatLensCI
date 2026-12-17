@@ -1,0 +1,1224 @@
+{
+  "by_cap": {
+    "always_order": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 916633.5,
+        "mean_recorded_http_latency_ms": 978.5303749999912,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 2.5,
+        "mean_verified_questions": 3.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 1833267.0,
+        "mean_recorded_http_latency_ms": 1957.0607499999824,
+        "mean_redundant_answers": 0.6666666666666666,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 4.333333333333333,
+        "mean_verified_questions": 5.333333333333333,
+        "runs": 24,
+        "utility_range": [
+          2.0,
+          6.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 2749900.5,
+        "mean_recorded_http_latency_ms": 2935.5911249999735,
+        "mean_redundant_answers": 2.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 5.5,
+        "mean_verified_questions": 7.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "coverage_greedy": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 1803428.0,
+        "mean_recorded_http_latency_ms": 867.7050000001145,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 1833267.0,
+        "mean_recorded_http_latency_ms": 1957.0607499999824,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 5.0,
+        "mean_verified_questions": 6.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          6.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 1863106.0,
+        "mean_recorded_http_latency_ms": 3046.41649999985,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 1863106.0,
+        "mean_recorded_http_latency_ms": 3046.41649999985,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "newest_first": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 456.8256000002293,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 59678.0,
+        "mean_recorded_http_latency_ms": 2178.7114999997357,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 2.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          2.0,
+          2.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 1863106.0,
+        "mean_recorded_http_latency_ms": 3046.41649999985,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "oldest_first": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 1803428.0,
+        "mean_recorded_http_latency_ms": 867.7050000001145,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 3606856.0,
+        "mean_recorded_http_latency_ms": 1735.410000000229,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3457.2958999997354,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "random": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 768,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 916633.5,
+        "mean_recorded_http_latency_ms": 978.5303749999912,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 2.5,
+        "mean_verified_questions": 3.0,
+        "runs": 768,
+        "utility_range": [
+          0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 1833267.0,
+        "mean_recorded_http_latency_ms": 1957.0607499999824,
+        "mean_redundant_answers": 0.6666666666666666,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 4.333333333333333,
+        "mean_verified_questions": 5.333333333333333,
+        "runs": 768,
+        "utility_range": [
+          2.0,
+          6.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 2749900.5,
+        "mean_recorded_http_latency_ms": 2935.5911249999735,
+        "mean_redundant_answers": 2.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 5.5,
+        "mean_verified_questions": 7.0,
+        "runs": 768,
+        "utility_range": [
+          4.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 768,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "static_gain": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 1803428.0,
+        "mean_recorded_http_latency_ms": 867.7050000001145,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 3606856.0,
+        "mean_recorded_http_latency_ms": 1735.410000000229,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 3636695.0,
+        "mean_recorded_http_latency_ms": 2824.765750000097,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 5.0,
+        "mean_verified_questions": 6.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    }
+  },
+  "by_realized_trace_cost": {
+    "always_order": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 916633.5,
+        "mean_recorded_http_latency_ms": 978.5303749999912,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 2.5,
+        "mean_verified_questions": 3.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 1833267.0,
+        "mean_recorded_http_latency_ms": 1957.0607499999824,
+        "mean_redundant_answers": 0.6666666666666666,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 4.333333333333333,
+        "mean_verified_questions": 5.333333333333333,
+        "runs": 24,
+        "utility_range": [
+          2.0,
+          6.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 2749900.5,
+        "mean_recorded_http_latency_ms": 2935.5911249999735,
+        "mean_redundant_answers": 2.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 5.5,
+        "mean_verified_questions": 7.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "coverage_greedy": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 1803428.0,
+        "mean_recorded_http_latency_ms": 867.7050000001145,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 1833267.0,
+        "mean_recorded_http_latency_ms": 1957.0607499999824,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 5.0,
+        "mean_verified_questions": 6.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          6.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 1863106.0,
+        "mean_recorded_http_latency_ms": 3046.41649999985,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "newest_first": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 456.8256000002293,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 59678.0,
+        "mean_recorded_http_latency_ms": 2178.7114999997357,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 2.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          2.0,
+          2.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 1863106.0,
+        "mean_recorded_http_latency_ms": 3046.41649999985,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "oldest_first": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 1803428.0,
+        "mean_recorded_http_latency_ms": 867.7050000001145,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 3606856.0,
+        "mean_recorded_http_latency_ms": 1735.410000000229,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3457.2958999997354,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "random": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 768,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 916633.5,
+        "mean_recorded_http_latency_ms": 978.5303749999912,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 2.5,
+        "mean_verified_questions": 3.0,
+        "runs": 768,
+        "utility_range": [
+          0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 1833267.0,
+        "mean_recorded_http_latency_ms": 1957.0607499999824,
+        "mean_redundant_answers": 0.6666666666666666,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 4.333333333333333,
+        "mean_verified_questions": 5.333333333333333,
+        "runs": 768,
+        "utility_range": [
+          2.0,
+          6.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 2749900.5,
+        "mean_recorded_http_latency_ms": 2935.5911249999735,
+        "mean_redundant_answers": 2.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 5.5,
+        "mean_verified_questions": 7.0,
+        "runs": 768,
+        "utility_range": [
+          4.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 768,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    },
+    "static_gain": {
+      "0": {
+        "mean_recorded_body_bytes": 0.0,
+        "mean_recorded_http_latency_ms": 0.0,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 0.0,
+        "mean_utility": 0.0,
+        "mean_verified_questions": 0.0,
+        "runs": 24,
+        "utility_range": [
+          0,
+          0
+        ]
+      },
+      "1": {
+        "mean_recorded_body_bytes": 1803428.0,
+        "mean_recorded_http_latency_ms": 867.7050000001145,
+        "mean_redundant_answers": 0.0,
+        "mean_trace_requests": 1.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "2": {
+        "mean_recorded_body_bytes": 3606856.0,
+        "mean_recorded_http_latency_ms": 1735.410000000229,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 2.0,
+        "mean_utility": 4.0,
+        "mean_verified_questions": 4.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          4.0
+        ]
+      },
+      "3": {
+        "mean_recorded_body_bytes": 3636695.0,
+        "mean_recorded_http_latency_ms": 2824.765750000097,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 3.0,
+        "mean_utility": 5.0,
+        "mean_verified_questions": 6.0,
+        "runs": 24,
+        "utility_range": [
+          4.0,
+          6.0
+        ]
+      },
+      "4": {
+        "mean_recorded_body_bytes": 3666534.0,
+        "mean_recorded_http_latency_ms": 3914.1214999999647,
+        "mean_redundant_answers": 4.0,
+        "mean_trace_requests": 4.0,
+        "mean_utility": 6.0,
+        "mean_verified_questions": 8.0,
+        "runs": 24,
+        "utility_range": [
+          6.0,
+          6.0
+        ]
+      }
+    }
+  },
+  "current_status_certificates": 0,
+  "distinct_verified_environment_questions": 8,
+  "execution_code_hashes": {
+    "benchmark/freshness.py": "f02c7464bef51e5b3e28505c9a3de0d350f13e43b9f03e74734ea962759be08b",
+    "benchmark/refresh_comparison.py": "b923b1f797793f29f4e9a5599467cbb57af263fca847aa46290762b669606432",
+    "covreason/contract.py": "d376be2318c0a79be133bd2ebd0971a24c47e823fa0a99f28cb4acedbc42dd08",
+    "covreason/evidence.py": "32bceb8ba142bbd18634de214ddbda453142994943504e85756a93e99b663ce2",
+    "covreason/feeds.py": "89c3c1e32d839b5ea02852350eedb4783245e74e9f3bbdef7584ebc88a4e0d07",
+    "covreason/reasoner.py": "bd240b1f815611e9bce3965d89d5b61fd0f93c92671fa5e08ec4a7a17c86b834",
+    "covreason/refresh.py": "96350110f8b2e1e61f61942190e40b64d80d0f6d25f259c323fec6369df48703",
+    "covreason/verifier.py": "801784851641f4a6c17e6dd171aef6dbbd7dd4f591626356d6d065ea6bdb7aad"
+  },
+  "human_reviewed": 0,
+  "limitations": [
+    "one previously inspected four-attempt trace, with fixed outcome/cost counterfactual assumptions",
+    "constructed balanced workload; not representative query traffic or an unseen test",
+    "permutations/seeds are computational sensitivity controls, not independent acquisitions",
+    "classic greedy coverage is a simple baseline, not a new temporal-risk algorithm",
+    "equal caps are not equal realized costs when marginal coverage stops early",
+    "failed source has no imputed current label; no current-status certificate or prose entailment claim",
+    "no matched live trial, calibrated risk model, future holdout or independent human review"
+  ],
+  "manifest_sha256": "8577fa11199a0414762fa380438f0860d51dd4714202b0d579bad3528a0c2d73",
+  "mean_request_latency_utility_points": [
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "coverage_greedy",
+      "recorded_http_latency_ms": 0.0,
+      "trace_request_units": 0,
+      "utility": 0.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "coverage_greedy",
+      "recorded_http_latency_ms": 867.7050000001145,
+      "trace_request_units": 1,
+      "utility": 4.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "coverage_greedy",
+      "recorded_http_latency_ms": 1957.0607499999824,
+      "trace_request_units": 2,
+      "utility": 5.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "coverage_greedy",
+      "recorded_http_latency_ms": 3046.41649999985,
+      "trace_request_units": 3,
+      "utility": 6.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "static_gain",
+      "recorded_http_latency_ms": 0.0,
+      "trace_request_units": 0,
+      "utility": 0.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "static_gain",
+      "recorded_http_latency_ms": 867.7050000001145,
+      "trace_request_units": 1,
+      "utility": 4.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "static_gain",
+      "recorded_http_latency_ms": 1735.410000000229,
+      "trace_request_units": 2,
+      "utility": 4.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "static_gain",
+      "recorded_http_latency_ms": 2824.765750000097,
+      "trace_request_units": 3,
+      "utility": 5.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "static_gain",
+      "recorded_http_latency_ms": 3914.1214999999647,
+      "trace_request_units": 4,
+      "utility": 6.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "oldest_first",
+      "recorded_http_latency_ms": 0.0,
+      "trace_request_units": 0,
+      "utility": 0.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "oldest_first",
+      "recorded_http_latency_ms": 867.7050000001145,
+      "trace_request_units": 1,
+      "utility": 4.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "oldest_first",
+      "recorded_http_latency_ms": 1735.410000000229,
+      "trace_request_units": 2,
+      "utility": 4.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "oldest_first",
+      "recorded_http_latency_ms": 3457.2958999997354,
+      "trace_request_units": 3,
+      "utility": 6.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "oldest_first",
+      "recorded_http_latency_ms": 3914.1214999999647,
+      "trace_request_units": 4,
+      "utility": 6.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "newest_first",
+      "recorded_http_latency_ms": 0.0,
+      "trace_request_units": 0,
+      "utility": 0.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "newest_first",
+      "recorded_http_latency_ms": 456.8256000002293,
+      "trace_request_units": 1,
+      "utility": 0.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "newest_first",
+      "recorded_http_latency_ms": 2178.7114999997357,
+      "trace_request_units": 2,
+      "utility": 2.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "newest_first",
+      "recorded_http_latency_ms": 3046.41649999985,
+      "trace_request_units": 3,
+      "utility": 6.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "newest_first",
+      "recorded_http_latency_ms": 3914.1214999999647,
+      "trace_request_units": 4,
+      "utility": 6.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "always_order",
+      "recorded_http_latency_ms": 0.0,
+      "trace_request_units": 0,
+      "utility": 0.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "always_order",
+      "recorded_http_latency_ms": 978.5303749999912,
+      "trace_request_units": 1,
+      "utility": 2.5
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "always_order",
+      "recorded_http_latency_ms": 1957.0607499999824,
+      "trace_request_units": 2,
+      "utility": 4.333333333333333
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "always_order",
+      "recorded_http_latency_ms": 2935.5911249999735,
+      "trace_request_units": 3,
+      "utility": 5.5
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "always_order",
+      "recorded_http_latency_ms": 3914.1214999999647,
+      "trace_request_units": 4,
+      "utility": 6.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "random",
+      "recorded_http_latency_ms": 0.0,
+      "trace_request_units": 0,
+      "utility": 0.0
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "random",
+      "recorded_http_latency_ms": 978.5303749999912,
+      "trace_request_units": 1,
+      "utility": 2.5
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "random",
+      "recorded_http_latency_ms": 1957.0607499999824,
+      "trace_request_units": 2,
+      "utility": 4.333333333333333
+    },
+    {
+      "dominated_in_mean_request_latency_utility": false,
+      "policy": "random",
+      "recorded_http_latency_ms": 2935.5911249999735,
+      "trace_request_units": 3,
+      "utility": 5.5
+    },
+    {
+      "dominated_in_mean_request_latency_utility": true,
+      "policy": "random",
+      "recorded_http_latency_ms": 3914.1214999999647,
+      "trace_request_units": 4,
+      "utility": 6.0
+    }
+  ],
+  "new_http_attempts": 0,
+  "new_model_calls": 0,
+  "original_http_attempts": 4,
+  "paired_equal_cost_differences": [
+    {
+      "cap": 0,
+      "difference_range": [
+        0,
+        0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.0,
+      "other": "static_gain"
+    },
+    {
+      "cap": 0,
+      "difference_range": [
+        0,
+        0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.0,
+      "other": "oldest_first"
+    },
+    {
+      "cap": 0,
+      "difference_range": [
+        0,
+        0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.0,
+      "other": "newest_first"
+    },
+    {
+      "cap": 0,
+      "difference_range": [
+        0,
+        0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.0,
+      "other": "always_order"
+    },
+    {
+      "cap": 1,
+      "difference_range": [
+        0.0,
+        0.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.0,
+      "other": "static_gain"
+    },
+    {
+      "cap": 1,
+      "difference_range": [
+        0.0,
+        0.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.0,
+      "other": "oldest_first"
+    },
+    {
+      "cap": 1,
+      "difference_range": [
+        4.0,
+        4.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 4.0,
+      "other": "newest_first"
+    },
+    {
+      "cap": 1,
+      "difference_range": [
+        0.0,
+        4.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 1.5,
+      "other": "always_order"
+    },
+    {
+      "cap": 2,
+      "difference_range": [
+        0.0,
+        2.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 1.0,
+      "other": "static_gain"
+    },
+    {
+      "cap": 2,
+      "difference_range": [
+        0.0,
+        2.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 1.0,
+      "other": "oldest_first"
+    },
+    {
+      "cap": 2,
+      "difference_range": [
+        2.0,
+        4.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 3.0,
+      "other": "newest_first"
+    },
+    {
+      "cap": 2,
+      "difference_range": [
+        0.0,
+        4.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.6666666666666666,
+      "other": "always_order"
+    },
+    {
+      "cap": 3,
+      "difference_range": [
+        0.0,
+        2.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 1.0,
+      "other": "static_gain"
+    },
+    {
+      "cap": 3,
+      "difference_range": [
+        0.0,
+        0.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.0,
+      "other": "oldest_first"
+    },
+    {
+      "cap": 3,
+      "difference_range": [
+        0.0,
+        0.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.0,
+      "other": "newest_first"
+    },
+    {
+      "cap": 3,
+      "difference_range": [
+        0.0,
+        2.0
+      ],
+      "matched_order_and_actual_cost_pairs": 24,
+      "mean_utility_difference": 0.5,
+      "other": "always_order"
+    },
+    {
+      "cap": 4,
+      "difference_range": null,
+      "matched_order_and_actual_cost_pairs": 0,
+      "mean_utility_difference": null,
+      "other": "static_gain"
+    },
+    {
+      "cap": 4,
+      "difference_range": null,
+      "matched_order_and_actual_cost_pairs": 0,
+      "mean_utility_difference": null,
+      "other": "oldest_first"
+    },
+    {
+      "cap": 4,
+      "difference_range": null,
+      "matched_order_and_actual_cost_pairs": 0,
+      "mean_utility_difference": null,
+      "other": "newest_first"
+    },
+    {
+      "cap": 4,
+      "difference_range": null,
+      "matched_order_and_actual_cost_pairs": 0,
+      "mean_utility_difference": null,
+      "other": "always_order"
+    }
+  ],
+  "question_count": 12,
+  "questions_without_a_validated_observation": 4,
+  "schedule_runs": 4440,
+  "source_families": 3,
+  "status": "EXPLORATORY_SINGLE_TRACE_COUNTERFACTUAL",
+  "verified_environment_certificates": 12
+}

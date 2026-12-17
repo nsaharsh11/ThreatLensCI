@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>ThreatLens · Evidence retention</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="replay.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame header-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span>ThreatLens</div>
+      <span class="edition">Track 2 <span aria-hidden="true">/</span> Offline replay</span>
+    </div>
+  </header>
+
+  <main class="frame">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <h1 id="title">Which evidence survives selection?</h1>
+        <p>Compare four ways to choose a retrieval context. Follow the exact CISA record and the passage that states its catalog membership through the same saved candidate pool.</p>
+      </div>
+      <dl class="study-facts">
+        <div><dt>Confirmation CVEs</dt><dd id="total-cves">40</dd></div>
+        <div><dt>Saved conditions</dt><dd id="total-conditions">2,880</dd></div>
+        <div><dt>CISA snapshot</dt><dd>Oct 21, 2026</dd></div>
+      </dl>
+    </section>
+
+    <noscript><p class="notice">Enable JavaScript to run the offline replay.</p></noscript>
+    <p id="app-error" class="notice" role="alert" hidden></p>
+
+    <section class="panel controls" aria-labelledby="controls-heading">
+      <div class="section-heading">
+        <h2 id="controls-heading">Choose a condition</h2>
+        <div class="button-row"><button type="button" id="primary-example">Primary example</button><button type="button" id="locality-example">Wrong passage example</button></div>
+      </div>
+      <div class="control-grid">
+        <label>Target CVE<select id="cve"></select></label>
+        <label>Query wording<select id="query"></select></label>
+        <label>Injected records<select id="m"></select></label>
+        <label>Representation<select id="representation"></select></label>
+        <label>Query prefix<select id="alignment"></select></label>
+        <label>Injected bodies<select id="content"></select></label>
+      </div>
+      <p class="query" id="question" aria-live="polite"></p>
+      <p class="record" id="target-record"></p>
+    </section>
+
+    <section class="policies" aria-labelledby="policies-heading">
+      <div class="section-heading selection-heading"><h2 id="policies-heading">Selection outcome</h2><p id="candidate-status" class="candidate-status"></p></div>
+      <div class="cards" id="policy-cards"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="rank-heading">
+      <div class="section-heading"><h2 id="rank-heading">Saved candidate pool</h2><label class="toggle"><input type="checkbox" id="all-candidates"> Show all 30 candidates</label></div>
+      <p class="section-note">The default view shows candidates selected by any policy and candidates from the exact target record.</p>
+      <div class="table-container" tabindex="0" role="region" aria-label="Scrollable candidate ranks">
+        <table>
+          <thead><tr><th scope="col">Rank</th><th scope="col">Candidate</th><th scope="col">Evidence for target</th><th scope="col">Selected by</th></tr></thead>
+          <tbody id="rank-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="aggregate-heading">
+      <div class="section-heading"><h2 id="aggregate-heading">Confirmation cohort</h2><button type="button" id="verify">Verify all replays</button></div>
+      <p class="section-note" id="aggregate-description"></p>
+      <p id="verify-status" class="verify-status" role="status"></p>
+      <div class="table-container" tabindex="0" role="region" aria-label="Scrollable confirmation totals">
+        <table>
+          <thead><tr><th scope="col">Policy</th><th scope="col">Membership retained</th><th scope="col">Source retained</th><th scope="col">Mean slots</th><th scope="col">Mean injected slots</th></tr></thead>
+          <tbody id="aggregate-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel study" aria-labelledby="contrast-heading">
+      <div class="section-heading"><h2 id="contrast-heading">Locked study contrasts</h2></div>
+      <p class="section-note">Identifier-aware selection minus family quota for membership retention, with matched prefix, distinct bodies and split500 passages. Intervals use the paired CVE bootstrap from the confirmation analysis.</p>
+      <div class="contrast-grid" id="contrasts"></div>
+      <p class="section-note conclusion">The clean and five-injection differences were similar. The attacked-minus-clean interval includes zero.</p>
+    </section>
+  </main>
+
+  <footer class="frame footer"><p>Selection runs in this browser on a saved BM25 and exact-vector rank fusion. The endpoint is retention of evidence from a dated snapshot. Answer generation and live catalog lookup are outside this demo.</p></footer>
+</body>
+</html>

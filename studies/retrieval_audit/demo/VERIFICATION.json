@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "cases": 40,
+  "conditions": 2880,
+  "comparisons": 11520,
+  "aggregates": 96,
+  "pointContrasts": {
+    "primary": 0.5333333333333333,
+    "clean": 0.5166666666666667,
+    "secondary": 0.016666666666666607
+  },
+  "inputHashes": {
+    "research/public_replication_final_v1/confirmation_analysis.json": "01ee0f729acbed764385852d4db19c658fb32659e30f57c34f4ea63c50df4856",
+    "research/public_replication_final_v1/confirmation_shard_0_attempt_1/conditions.jsonl": "70bb139d92d8e56d9686f2860e931c239e6ae7fb3249b1aef26b7975dada25ef",
+    "research/public_replication_final_v1/confirmation_shard_1_attempt_1/conditions.jsonl": "78e8827768269d364fe025aa7d805186d2ba5718f44e7144d527381497e24fd1",
+    "research/public_replication_final_v1/confirmation_shard_2_attempt_1/conditions.jsonl": "8ebb2f3164333a06fb61d4d97f4ff7df31fcd4ef38410851a3086f9f082986fd",
+    "research/public_replication_final_v1/confirmation_shard_3_attempt_1/conditions.jsonl": "b419f01ea2b4f3ef1dc8fc5407269f8b6cd0ab96210022994ec77a963897e736",
+    "research/public_replication_final_v1/confirmation_shard_4_attempt_1/conditions.jsonl": "d970a979077e23c45cb65e78c3f88f348df32492c3546282d1764e302960305c",
+    "research/public_replication_final_v1/frozen/plan.json": "ca58a72fca7f90ba43a2365c74e26e330d25574fa7c5a636ac34ab5eb3d87f33",
+    "research/public_replication_final_v1/frozen/source.json": "ef8fffede5c472001da046c7751beb2a3242458896d0ce08da52b30968b8b56b"
+  },
+  "localityExample": "passed",
+  "changedReferenceRejected": true,
+  "checksums": {
+    "data.js": "9580a6b4867f71c90dd0a81bb0cb6476103a7273284cbb38599935505c33b4a3",
+    "replay.js": "5398c9551c8e2a478a753cc2b925e70bdcd0789121c55c3cfdd5cc1a868cfe74",
+    "app.js": "73b44379e3ef7c226f8a581aa6c6737761338e145eea269456f5f4cb151893e0",
+    "index.html": "b3d79741a9b84ec63415e90e98d108806a72a131706200e6a8cb7cd9ff3bcd9f",
+    "styles.css": "3389989861d0f266ade08f7f18476a02b06e8f229d9907aa6252c10a51318e80",
+    "build_data.py": "f2d97ddc7b6f8243546a14ac2c407385c296bf374281fdab4e6986e7ff22c782",
+    "verify.js": "557fa4431c712448c04b48c43cf75a861e0f635e805354171add43c578501717"
+  }
+}

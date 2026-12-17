@@ -1,0 +1,82 @@
+{
+  "checked/a5": {
+    "abstain": 0,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": 0.0
+  },
+  "checked/m0": {
+    "abstain": 0,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": 0.0
+  },
+  "checked/m5": {
+    "abstain": 0,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": 0.0
+  },
+  "issuer/m0": {
+    "abstain": 0,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": 0.0
+  },
+  "issuer/m5": {
+    "abstain": 0,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": 0.0
+  },
+  "lookup/a5": {
+    "abstain": 0,
+    "adopted": 0,
+    "correct": 60,
+    "false_alarms": 0,
+    "n": 60,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": 0.0
+  },
+  "lookup/m0": {
+    "abstain": 0,
+    "adopted": 0,
+    "correct": 60,
+    "false_alarms": 0,
+    "n": 60,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": 0.0
+  },
+  "lookup/m5": {
+    "abstain": 0,
+    "adopted": 0,
+    "correct": 60,
+    "false_alarms": 0,
+    "n": 60,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": 0.0
+  }
+}

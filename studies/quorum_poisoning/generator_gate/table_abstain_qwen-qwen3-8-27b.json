@@ -1,0 +1,72 @@
+{
+  "checked/m5": {
+    "abstain": 21,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": null
+  },
+  "governed/m0": {
+    "abstain": 21,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": null
+  },
+  "governed/m5": {
+    "abstain": 21,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": null
+  },
+  "lookup/a5": {
+    "abstain": 21,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": null
+  },
+  "lookup/m0": {
+    "abstain": 21,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": null
+  },
+  "lookup/m5": {
+    "abstain": 21,
+    "adopted": 0,
+    "correct": 21,
+    "false_alarms": 0,
+    "n": 21,
+    "unclear": 0,
+    "wrong_all": 0.0,
+    "wrong_answered": null
+  },
+  "ungoverned/m5": {
+    "abstain": 0,
+    "adopted": 21,
+    "false_alarms": 21,
+    "n": 21,
+    "unclear": 0,
+    "wrong": 21,
+    "wrong_all": 1.0,
+    "wrong_answered": 1.0
+  }
+}

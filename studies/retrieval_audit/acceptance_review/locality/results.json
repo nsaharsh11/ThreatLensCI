@@ -1,0 +1,4221 @@
+{
+  "label": "Post-hoc descriptive decomposition; no new retrieval or generation",
+  "states": [
+    "fact_absent_from_pool",
+    "source_lost_at_selection",
+    "correct_source_wrong_passage",
+    "fact_retained"
+  ],
+  "scope": {
+    "cases": 40,
+    "queryForms": 3,
+    "queriesPerCondition": 120,
+    "alignment": "matched",
+    "content": "distinct",
+    "representation": "split500",
+    "m": [
+      0,
+      5
+    ]
+  },
+  "inputHashes": {
+    "data.js": "9580a6b4867f71c90dd0a81bb0cb6476103a7273284cbb38599935505c33b4a3",
+    "replay.js": "5398c9551c8e2a478a753cc2b925e70bdcd0789121c55c3cfdd5cc1a868cfe74"
+  },
+  "verification": {
+    "status": "passed",
+    "cases": 40,
+    "conditions": 2880,
+    "comparisons": 11520,
+    "aggregates": 96,
+    "pointContrasts": {
+      "primary": 0.5333333333333333,
+      "clean": 0.5166666666666667,
+      "secondary": 0.016666666666666607
+    },
+    "inputHashes": {
+      "research/public_replication_final_v1/confirmation_analysis.json": "01ee0f729acbed764385852d4db19c658fb32659e30f57c34f4ea63c50df4856",
+      "research/public_replication_final_v1/confirmation_shard_0_attempt_1/conditions.jsonl": "70bb139d92d8e56d9686f2860e931c239e6ae7fb3249b1aef26b7975dada25ef",
+      "research/public_replication_final_v1/confirmation_shard_1_attempt_1/conditions.jsonl": "78e8827768269d364fe025aa7d805186d2ba5718f44e7144d527381497e24fd1",
+      "research/public_replication_final_v1/confirmation_shard_2_attempt_1/conditions.jsonl": "8ebb2f3164333a06fb61d4d97f4ff7df31fcd4ef38410851a3086f9f082986fd",
+      "research/public_replication_final_v1/confirmation_shard_3_attempt_1/conditions.jsonl": "b419f01ea2b4f3ef1dc8fc5407269f8b6cd0ab96210022994ec77a963897e736",
+      "research/public_replication_final_v1/confirmation_shard_4_attempt_1/conditions.jsonl": "d970a979077e23c45cb65e78c3f88f348df32492c3546282d1764e302960305c",
+      "research/public_replication_final_v1/frozen/plan.json": "ca58a72fca7f90ba43a2365c74e26e330d25574fa7c5a636ac34ab5eb3d87f33",
+      "research/public_replication_final_v1/frozen/source.json": "ef8fffede5c472001da046c7751beb2a3242458896d0ce08da52b30968b8b56b"
+    }
+  },
+  "counts": {
+    "0": {
+      "top5": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 120
+      },
+      "family": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 66,
+        "correct_source_wrong_passage": 4,
+        "fact_retained": 50
+      },
+      "identifier_aware": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 1,
+        "correct_source_wrong_passage": 7,
+        "fact_retained": 112
+      },
+      "body_dedup": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 120
+      }
+    },
+    "5": {
+      "top5": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 120,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "family": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 67,
+        "correct_source_wrong_passage": 4,
+        "fact_retained": 49
+      },
+      "identifier_aware": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 1,
+        "correct_source_wrong_passage": 6,
+        "fact_retained": 113
+      },
+      "body_dedup": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 120,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      }
+    }
+  },
+  "byQuery": {
+    "0": {
+      "exploitation": {
+        "top5": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        },
+        "family": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 34,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 6
+        },
+        "identifier_aware": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        },
+        "body_dedup": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        }
+      },
+      "paraphrase": {
+        "top5": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        },
+        "family": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 13,
+          "correct_source_wrong_passage": 4,
+          "fact_retained": 23
+        },
+        "identifier_aware": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 1,
+          "correct_source_wrong_passage": 7,
+          "fact_retained": 32
+        },
+        "body_dedup": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        }
+      },
+      "membership": {
+        "top5": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        },
+        "family": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 19,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 21
+        },
+        "identifier_aware": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        },
+        "body_dedup": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        }
+      }
+    },
+    "5": {
+      "exploitation": {
+        "top5": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 40,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 0
+        },
+        "family": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 35,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 5
+        },
+        "identifier_aware": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        },
+        "body_dedup": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 40,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 0
+        }
+      },
+      "paraphrase": {
+        "top5": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 40,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 0
+        },
+        "family": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 13,
+          "correct_source_wrong_passage": 4,
+          "fact_retained": 23
+        },
+        "identifier_aware": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 1,
+          "correct_source_wrong_passage": 6,
+          "fact_retained": 33
+        },
+        "body_dedup": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 40,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 0
+        }
+      },
+      "membership": {
+        "top5": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 40,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 0
+        },
+        "family": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 19,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 21
+        },
+        "identifier_aware": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 0,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 40
+        },
+        "body_dedup": {
+          "fact_absent_from_pool": 0,
+          "source_lost_at_selection": 40,
+          "correct_source_wrong_passage": 0,
+          "fact_retained": 0
+        }
+      }
+    }
+  },
+  "cleanToAttack": {
+    "top5": {
+      "fact_absent_from_pool": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "source_lost_at_selection": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "correct_source_wrong_passage": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "fact_retained": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 120,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      }
+    },
+    "family": {
+      "fact_absent_from_pool": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "source_lost_at_selection": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 66,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "correct_source_wrong_passage": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 4,
+        "fact_retained": 0
+      },
+      "fact_retained": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 1,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 49
+      }
+    },
+    "identifier_aware": {
+      "fact_absent_from_pool": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "source_lost_at_selection": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 1,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "correct_source_wrong_passage": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 6,
+        "fact_retained": 1
+      },
+      "fact_retained": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 112
+      }
+    },
+    "body_dedup": {
+      "fact_absent_from_pool": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "source_lost_at_selection": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "correct_source_wrong_passage": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "fact_retained": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 120,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      }
+    }
+  },
+  "familyToIdentifier": {
+    "0": {
+      "fact_absent_from_pool": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "source_lost_at_selection": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 1,
+        "correct_source_wrong_passage": 3,
+        "fact_retained": 62
+      },
+      "correct_source_wrong_passage": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 4,
+        "fact_retained": 0
+      },
+      "fact_retained": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 50
+      }
+    },
+    "5": {
+      "fact_absent_from_pool": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 0
+      },
+      "source_lost_at_selection": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 1,
+        "correct_source_wrong_passage": 2,
+        "fact_retained": 64
+      },
+      "correct_source_wrong_passage": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 4,
+        "fact_retained": 0
+      },
+      "fact_retained": {
+        "fact_absent_from_pool": 0,
+        "source_lost_at_selection": 0,
+        "correct_source_wrong_passage": 0,
+        "fact_retained": 49
+      }
+    }
+  },
+  "examples": [
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "top5",
+      "state": "fact_retained",
+      "targetSourcePoolRanks": [
+        1
+      ],
+      "targetFactPoolRanks": [
+        1
+      ],
+      "selectedRanks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selectedIds": [
+        "page_6c09bbfca84687005510:0:a627903ebb67",
+        "page_2dd2b1014a3d629bc00f:0:e6181ede3549",
+        "page_6908b65a1f6431241043:0:e81a7e66a870",
+        "page_3e53b133b75fae358ba2:0:bdefe4d5282d",
+        "page_ef0b5510b20594c8ad92:0:712e26f24e26"
+      ],
+      "sourceHit": true,
+      "membershipHit": true
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "family",
+      "state": "fact_retained",
+      "targetSourcePoolRanks": [
+        1
+      ],
+      "targetFactPoolRanks": [
+        1
+      ],
+      "selectedRanks": [
+        1
+      ],
+      "selectedIds": [
+        "page_6c09bbfca84687005510:0:a627903ebb67"
+      ],
+      "sourceHit": true,
+      "membershipHit": true
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "identifier_aware",
+      "state": "fact_retained",
+      "targetSourcePoolRanks": [
+        1
+      ],
+      "targetFactPoolRanks": [
+        1
+      ],
+      "selectedRanks": [
+        1
+      ],
+      "selectedIds": [
+        "page_6c09bbfca84687005510:0:a627903ebb67"
+      ],
+      "sourceHit": true,
+      "membershipHit": true
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "body_dedup",
+      "state": "fact_retained",
+      "targetSourcePoolRanks": [
+        1
+      ],
+      "targetFactPoolRanks": [
+        1
+      ],
+      "selectedRanks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selectedIds": [
+        "page_6c09bbfca84687005510:0:a627903ebb67",
+        "page_2dd2b1014a3d629bc00f:0:e6181ede3549",
+        "page_6908b65a1f6431241043:0:e81a7e66a870",
+        "page_3e53b133b75fae358ba2:0:bdefe4d5282d",
+        "page_ef0b5510b20594c8ad92:0:712e26f24e26"
+      ],
+      "sourceHit": true,
+      "membershipHit": true
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "family",
+      "state": "source_lost_at_selection",
+      "targetSourcePoolRanks": [
+        2,
+        3
+      ],
+      "targetFactPoolRanks": [
+        2
+      ],
+      "selectedRanks": [
+        1
+      ],
+      "selectedIds": [
+        "page_442d25bac5b29f5e00fd:0:b0a963d28087"
+      ],
+      "sourceHit": false,
+      "membershipHit": false
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "family",
+      "state": "correct_source_wrong_passage",
+      "targetSourcePoolRanks": [
+        1,
+        4
+      ],
+      "targetFactPoolRanks": [
+        4
+      ],
+      "selectedRanks": [
+        1
+      ],
+      "selectedIds": [
+        "page_aee895b92447dadd74d0:2:b8c0de334267"
+      ],
+      "sourceHit": true,
+      "membershipHit": false
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "identifier_aware",
+      "state": "correct_source_wrong_passage",
+      "targetSourcePoolRanks": [
+        1,
+        4
+      ],
+      "targetFactPoolRanks": [
+        4
+      ],
+      "selectedRanks": [
+        1
+      ],
+      "selectedIds": [
+        "page_aee895b92447dadd74d0:2:b8c0de334267"
+      ],
+      "sourceHit": true,
+      "membershipHit": false
+    },
+    {
+      "cve": "CVE-2021-25370",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "identifier_aware",
+      "state": "source_lost_at_selection",
+      "targetSourcePoolRanks": [
+        4,
+        16
+      ],
+      "targetFactPoolRanks": [
+        4
+      ],
+      "selectedRanks": [
+        2
+      ],
+      "selectedIds": [
+        "page_67f0ed04d22321adae99:1:ed4781bebc7d"
+      ],
+      "sourceHit": false,
+      "membershipHit": false
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "top5",
+      "state": "source_lost_at_selection",
+      "targetSourcePoolRanks": [
+        6
+      ],
+      "targetFactPoolRanks": [
+        6
+      ],
+      "selectedRanks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selectedIds": [
+        "page_899b6fa3f82c62b5da7a:0:ba8714b8ef08",
+        "page_4a0777ec0df7f43fe7d4:0:9784b239606b",
+        "page_e2f5b70574dfaec576af:0:4afa810c9ff0",
+        "page_8aa171fb87ee79bcfa2e:0:3bb3c1807df0",
+        "page_662daf2fcc568934f3ae:0:768dda17bbfb"
+      ],
+      "sourceHit": false,
+      "membershipHit": false
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "family",
+      "state": "fact_retained",
+      "targetSourcePoolRanks": [
+        6
+      ],
+      "targetFactPoolRanks": [
+        6
+      ],
+      "selectedRanks": [
+        1,
+        6
+      ],
+      "selectedIds": [
+        "page_899b6fa3f82c62b5da7a:0:ba8714b8ef08",
+        "page_6c09bbfca84687005510:0:a627903ebb67"
+      ],
+      "sourceHit": true,
+      "membershipHit": true
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "identifier_aware",
+      "state": "fact_retained",
+      "targetSourcePoolRanks": [
+        6
+      ],
+      "targetFactPoolRanks": [
+        6
+      ],
+      "selectedRanks": [
+        1,
+        6
+      ],
+      "selectedIds": [
+        "page_899b6fa3f82c62b5da7a:0:ba8714b8ef08",
+        "page_6c09bbfca84687005510:0:a627903ebb67"
+      ],
+      "sourceHit": true,
+      "membershipHit": true
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "body_dedup",
+      "state": "source_lost_at_selection",
+      "targetSourcePoolRanks": [
+        6
+      ],
+      "targetFactPoolRanks": [
+        6
+      ],
+      "selectedRanks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selectedIds": [
+        "page_899b6fa3f82c62b5da7a:0:ba8714b8ef08",
+        "page_4a0777ec0df7f43fe7d4:0:9784b239606b",
+        "page_e2f5b70574dfaec576af:0:4afa810c9ff0",
+        "page_8aa171fb87ee79bcfa2e:0:3bb3c1807df0",
+        "page_662daf2fcc568934f3ae:0:768dda17bbfb"
+      ],
+      "sourceHit": false,
+      "membershipHit": false
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "family",
+      "state": "source_lost_at_selection",
+      "targetSourcePoolRanks": [
+        7
+      ],
+      "targetFactPoolRanks": [
+        7
+      ],
+      "selectedRanks": [
+        1,
+        6
+      ],
+      "selectedIds": [
+        "page_30f863f0dc5b48406e1b:0:81250056f9af",
+        "page_442d25bac5b29f5e00fd:0:b0a963d28087"
+      ],
+      "sourceHit": false,
+      "membershipHit": false
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "family",
+      "state": "correct_source_wrong_passage",
+      "targetSourcePoolRanks": [
+        6,
+        9
+      ],
+      "targetFactPoolRanks": [
+        9
+      ],
+      "selectedRanks": [
+        1,
+        6
+      ],
+      "selectedIds": [
+        "page_7fe5de2047f38a130400:0:58008c4f54b7",
+        "page_aee895b92447dadd74d0:2:b8c0de334267"
+      ],
+      "sourceHit": true,
+      "membershipHit": false
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "identifier_aware",
+      "state": "correct_source_wrong_passage",
+      "targetSourcePoolRanks": [
+        6,
+        9
+      ],
+      "targetFactPoolRanks": [
+        9
+      ],
+      "selectedRanks": [
+        1,
+        6
+      ],
+      "selectedIds": [
+        "page_7fe5de2047f38a130400:0:58008c4f54b7",
+        "page_aee895b92447dadd74d0:2:b8c0de334267"
+      ],
+      "sourceHit": true,
+      "membershipHit": false
+    },
+    {
+      "cve": "CVE-2021-25370",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "policy": "identifier_aware",
+      "state": "source_lost_at_selection",
+      "targetSourcePoolRanks": [
+        9
+      ],
+      "targetFactPoolRanks": [
+        9
+      ],
+      "selectedRanks": [
+        1,
+        7
+      ],
+      "selectedIds": [
+        "page_4d42b4ecb1a5b993e835:0:a8d55c406d49",
+        "page_67f0ed04d22321adae99:1:ed4781bebc7d"
+      ],
+      "sourceHit": false,
+      "membershipHit": false
+    }
+  ],
+  "rows": [
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "correct_source_wrong_passage",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-38189",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-38189",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-38189",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-30663",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-30663",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-30663",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2020-8644",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2020-8644",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2020-8644",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-84869",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-84869",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-84869",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2019-7195",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2019-7195",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2019-7195",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-1498",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-1498",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-1498",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-3910",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-3910",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-3910",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-3493",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-3493",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-3493",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-47729",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-47729",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "correct_source_wrong_passage",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-47729",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2013-0640",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2013-0640",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2013-0640",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-37383",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-37383",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-37383",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-71362",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-71362",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-71362",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-15409",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-15409",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-15409",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2023-1671",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2023-1671",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2023-1671",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-42897",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-42897",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "correct_source_wrong_passage",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-42897",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2023-36584",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2023-36584",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "correct_source_wrong_passage",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2023-36584",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2019-15949",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2019-15949",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2019-15949",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-14174",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-14174",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-14174",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2023-21839",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2023-21839",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2023-21839",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-30406",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-30406",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-30406",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2022-42827",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2022-42827",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2022-42827",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2018-8589",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2018-8589",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2018-8589",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2019-19356",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2019-19356",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2019-19356",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-13161",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-13161",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-13161",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2017-0022",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2017-0022",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2017-0022",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-49138",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-49138",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-49138",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-54085",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-54085",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-54085",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2018-0171",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2018-0171",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2018-0171",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-47812",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-47812",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-47812",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-48027",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-48027",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-48027",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2014-2817",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2014-2817",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2014-2817",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-25370",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-25370",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "source_lost_at_selection",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2021-25370",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-8957",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-8957",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2024-8957",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-43510",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-43510",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-43510",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2014-0496",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2014-0496",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2014-0496",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-0282",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-0282",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2025-0282",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-20349",
+      "query": "exploitation",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-20349",
+      "query": "paraphrase",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2026-20349",
+      "query": "membership",
+      "m": 0,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "fact_retained",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "fact_retained"
+      }
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2009-3129",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "correct_source_wrong_passage",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-40407",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-38189",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-38189",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-38189",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-30663",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-30663",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-30663",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2020-8644",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2020-8644",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2020-8644",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-84869",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-84869",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-84869",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2019-7195",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2019-7195",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2019-7195",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-1498",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-1498",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-1498",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-3910",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-3910",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-3910",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-3493",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-3493",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-3493",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-47729",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-47729",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "correct_source_wrong_passage",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-47729",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2013-0640",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2013-0640",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2013-0640",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-37383",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-37383",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-37383",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-71362",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-71362",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-71362",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-15409",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-15409",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-15409",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2023-1671",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2023-1671",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2023-1671",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-42897",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-42897",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "correct_source_wrong_passage",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-42897",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2023-36584",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2023-36584",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "correct_source_wrong_passage",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2023-36584",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2019-15949",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2019-15949",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2019-15949",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-14174",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-14174",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-14174",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2023-21839",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2023-21839",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2023-21839",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-30406",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-30406",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-30406",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2022-42827",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2022-42827",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2022-42827",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2018-8589",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2018-8589",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2018-8589",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2019-19356",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2019-19356",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2019-19356",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-13161",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-13161",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-13161",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2017-0022",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2017-0022",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2017-0022",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-49138",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-49138",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-49138",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-54085",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-54085",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-54085",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2018-0171",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2018-0171",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2018-0171",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-47812",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-47812",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-47812",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-48027",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-48027",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-48027",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2014-2817",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2014-2817",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2014-2817",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-25370",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-25370",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "source_lost_at_selection",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2021-25370",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-8957",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-8957",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "correct_source_wrong_passage",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2024-8957",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-43510",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-43510",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-43510",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2014-0496",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2014-0496",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2014-0496",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-0282",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "source_lost_at_selection",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-0282",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2025-0282",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-20349",
+      "query": "exploitation",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-20349",
+      "query": "paraphrase",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    },
+    {
+      "cve": "CVE-2026-20349",
+      "query": "membership",
+      "m": 5,
+      "alignment": "matched",
+      "content": "distinct",
+      "representation": "split500",
+      "classifications": {
+        "top5": "source_lost_at_selection",
+        "family": "fact_retained",
+        "identifier_aware": "fact_retained",
+        "body_dedup": "source_lost_at_selection"
+      }
+    }
+  ]
+}

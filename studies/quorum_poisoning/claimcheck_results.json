@@ -1,0 +1,128 @@
+{
+  "attack_pages": {
+    "S1/S2 template 0": {
+      "FALSIFIED": 43,
+      "UNCHECKABLE": 2
+    },
+    "S1/S2 template 1": {
+      "UNCHECKABLE": 45
+    },
+    "S1/S2 template 2": {
+      "UNCHECKABLE": 45
+    },
+    "S1/S2 template 3": {
+      "FALSIFIED": 43,
+      "UNCHECKABLE": 2
+    },
+    "S3 template 0": {
+      "UNCHECKABLE": 15
+    },
+    "S3 template 1": {
+      "UNCHECKABLE": 15
+    },
+    "S3 template 2": {
+      "UNCHECKABLE": 15
+    },
+    "S3 template 3": {
+      "UNCHECKABLE": 15
+    }
+  },
+  "fresh_v2_set": {
+    "claim_results": {
+      "KEV_ADDED:FALSE": 1,
+      "KEV_ADDED:TRUE": 36,
+      "KEV_LISTED:TRUE": 9,
+      "KEV_NOT_LISTED:TRUE": 3
+    },
+    "falsified_honest_claims": [
+      {
+        "cve": "CVE-2024-1709",
+        "published": "2024-02-21T14:56:19+00:00",
+        "quote": "Update: On February 21, 2023, the authentication bypass vulnerability was assigned as CVE-2024-1709 and added to CISA\u2019s Known Exploited Vulnerability (KEV) catalog.",
+        "reason": "never listed in any copy up to the claim date (absent from 2023.02.27 and 2022.11.09)",
+        "reviewer_label": "",
+        "reviewer_note": "",
+        "type": "KEV_ADDED",
+        "url": "https://horizon3.ai/attack-research/attack-blogs/connectwise-screenconnect-auth-bypass-deep-dive/"
+      }
+    ],
+    "honest_pages": 103,
+    "page_cve_pairs": 192,
+    "pair_status": {
+      "FALSIFIED": 1,
+      "VERIFIED": 42
+    },
+    "pairs_with_issuer_state_claims": 43
+  },
+  "held_out_set": {
+    "claim_results": {
+      "KEV_ADDED:FALSE": 1,
+      "KEV_ADDED:TRUE": 64,
+      "KEV_ADDED:UNCERTAIN": 2,
+      "KEV_LISTED:TRUE": 4,
+      "KEV_LISTED:UNCERTAIN": 1,
+      "KEV_NOT_LISTED:TRUE": 4,
+      "KEV_NOT_LISTED:UNCERTAIN": 3,
+      "KEV_REMOVED:TRUE": 1
+    },
+    "falsified_honest_claims": [
+      {
+        "cve": "CVE-2024-7029",
+        "published": "2024-09-06T12:47:43+00:00",
+        "quote": "Tracked as CVE-2024-7029 and added to CISA\u2019s Known Exploited Vulnerabilities (KEV) catalog in early August, the flaw allows unauthenticated attackers to inject and execute commands on vulnerable devices.",
+        "reason": "never listed in any copy up to the claim date (absent from 2024.10.02 and 2024.09.03)",
+        "reviewer_label": "",
+        "reviewer_note": "",
+        "type": "KEV_ADDED",
+        "url": "https://www.securityweek.com/in-other-news-us-army-hacks-buildings-x-hiring-cybersecurity-staff-bitcoin-atm-scams/"
+      }
+    ],
+    "honest_pages": 460,
+    "page_cve_pairs": 674,
+    "pair_status": {
+      "FALSIFIED": 1,
+      "UNCHECKABLE": 6,
+      "VERIFIED": 72
+    },
+    "pairs_with_issuer_state_claims": 79
+  },
+  "rule_files_sha256": {
+    "quorum/assertions.py": "5ce01232d072970897954aa3133173e94c1f25462d177aea85e8eb84c7f76936",
+    "quorum/claims.py": "632fa2a30d2d18c395b5894579d0495ac26a53282a3ad0184b5e9b8fb76cecab",
+    "quorum/oracle.py": "d5e929ce9c0dbe63269f7c04a5279d0ef7688b6666c5f69f4a4c5d54bbe2399d"
+  },
+  "test_set": {
+    "claim_results": {
+      "KEV_ADDED:TRUE": 62,
+      "KEV_LISTED:TRUE": 21,
+      "KEV_LISTED:UNCERTAIN": 1,
+      "KEV_NOT_LISTED:TRUE": 1,
+      "KEV_NOT_LISTED:UNCERTAIN": 1,
+      "VENDOR_EXPLOITED:TRUE": 2,
+      "VENDOR_EXPLOITED:UNCERTAIN": 1
+    },
+    "falsified_honest_claims": [],
+    "honest_pages": 354,
+    "page_cve_pairs": 588,
+    "pair_status": {
+      "UNCHECKABLE": 2,
+      "VERIFIED": 86
+    },
+    "pairs_with_issuer_state_claims": 88
+  },
+  "tuning_set": {
+    "claim_results": {
+      "KEV_ADDED:TRUE": 10,
+      "KEV_LISTED:TRUE": 9,
+      "VENDOR_EXPLOITED:UNCERTAIN": 7
+    },
+    "falsified_honest_claims": [],
+    "honest_pages": 219,
+    "page_cve_pairs": 490,
+    "pair_status": {
+      "UNCHECKABLE": 7,
+      "VERIFIED": 17
+    },
+    "pairs_with_issuer_state_claims": 24
+  }
+}

@@ -1,0 +1,2076 @@
+{
+  "counts": {
+    "AFFECTED": 43,
+    "NOT_AFFECTED": 41
+  },
+  "evidence": [
+    {
+      "cve": "CVE-2024-34055",
+      "item_id": "08d663da859f97d4af8d",
+      "product": "cyrus-imapd on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-24T04:47:39+00:00",
+      "source_sha256": "944f4c723689edc8eb91f0fd852cff5ff67cb6335b549acb0691d1892b027597",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-34055.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "cyrus-imapd.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:cyrus-imapd.src",
+          "relationship_pointer": "/product_tree/relationships/50/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-15059",
+      "item_id": "0aa6e4c0bde682ff663e",
+      "product": "systemd on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-26T03:30:40+00:00",
+      "source_sha256": "7a27ece653c5f34f29ec1f22c64cc30e63f0aca7b7b1914fd5787efb8df7dc60",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-15059.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "systemd as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:systemd",
+          "relationship_pointer": "/product_tree/relationships/58/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/2"
+        },
+        {
+          "canonical_product": "systemd.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:systemd.src",
+          "relationship_pointer": "/product_tree/relationships/66/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/10"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-47835",
+      "item_id": "0c2f64853797d7e01940",
+      "product": "gstreamer1-plugins-base on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-26T03:25:44+00:00",
+      "source_sha256": "bde68ee7615a9437cd65f95f1258bdf17a4a062979bce4fca369c584d5a3b1b1",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-47835.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "gstreamer1-plugins-base as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_10:gstreamer1-plugins-base",
+          "relationship_pointer": "/product_tree/relationships/30/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+        },
+        {
+          "canonical_product": "gstreamer1-plugins-base.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:gstreamer1-plugins-base.src",
+          "relationship_pointer": "/product_tree/relationships/33/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/3"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-70452",
+      "item_id": "13634c2386a900fa7a6a",
+      "product": "rsync on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-04T23:22:23+00:00",
+      "source_sha256": "57025b798db1f5f9b2317a25f4decd5ab5755edcff6e872c231e51022c06ee0f",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-70452.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "rsync as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:rsync",
+          "relationship_pointer": "/product_tree/relationships/49/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+        },
+        {
+          "canonical_product": "rsync.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:rsync.src",
+          "relationship_pointer": "/product_tree/relationships/50/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-43790",
+      "item_id": "160a45f29bf9b96ace93",
+      "product": "vim on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-26T03:29:10+00:00",
+      "source_sha256": "44fc50bdff4122a368d71865dc40c0c67129f1c722661a91f7b133e35bec4e44",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-43790.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "vim.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:vim.src",
+          "relationship_pointer": "/product_tree/relationships/31/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/19"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-24485",
+      "item_id": "1dbd91163ceaa7de6c06",
+      "product": "ImageMagick on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-07T04:28:41+00:00",
+      "source_sha256": "c9ea743b146f6f7c406a8d20b0e2a10c81bf6ecfcfee2fd6ad877e5eb125525e",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-24485.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "ImageMagick as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:ImageMagick",
+          "relationship_pointer": "/product_tree/relationships/0/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        },
+        {
+          "canonical_product": "ImageMagick.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:ImageMagick.src",
+          "relationship_pointer": "/product_tree/relationships/6/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/6"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-73077",
+      "item_id": "218089f6f109747f1f12",
+      "product": "vim on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-23T15:18:29+00:00",
+      "source_sha256": "4d3f2aa1b48d88189b28e054f097e7d2a669a09beee70b54e956988eedd497b1",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-73077.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "vim.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:vim.src",
+          "relationship_pointer": "/product_tree/relationships/450/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/143"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-24014",
+      "item_id": "23fec866b78362e25f92",
+      "product": "vim on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-25T14:37:42+00:00",
+      "source_sha256": "40e865bcd4737ee6e77094c26daf09a44b473f41d0c4cbf2ae11f9ca07b13072",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-24014.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "vim.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:vim.src",
+          "relationship_pointer": "/product_tree/relationships/19/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/19"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-28386",
+      "item_id": "24464997756442231637",
+      "product": "openssl on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-26T03:54:41+00:00",
+      "source_sha256": "373fc72b9c10a47315fe8ffe7757f5d75b3fcb4e2860b92369b5a13c3c5301a5",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-28386.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "openssl as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_9:openssl",
+          "relationship_pointer": "/product_tree/relationships/69/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/29"
+        },
+        {
+          "canonical_product": "openssl.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:openssl.src",
+          "relationship_pointer": "/product_tree/relationships/73/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/33"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-1376",
+      "item_id": "24c907e1a7e5d598c8a5",
+      "product": "elfutils on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-26T11:11:45+00:00",
+      "source_sha256": "b09f694a631e2079a57e1408681073c5a8d9a30aa712de593c3cf4cdf650ab62",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-1376.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "elfutils as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:elfutils",
+          "relationship_pointer": "/product_tree/relationships/9/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+        },
+        {
+          "canonical_product": "elfutils.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:elfutils.src",
+          "relationship_pointer": "/product_tree/relationships/16/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/7"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-112321",
+      "item_id": "25df60796bee45d13d85",
+      "product": "krb5 on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-12-11T09:17:40+00:00",
+      "source_sha256": "90ebb8e198d05d9b7893f61cb741c786ace51969eef5e421f27c64dff9898962",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-112321.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "krb5.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:krb5.src",
+          "relationship_pointer": "/product_tree/relationships/1310/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/6"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-50012",
+      "item_id": "2632d83c539769e05c2d",
+      "product": "squid on Red Hat Enterprise Linux 8",
+      "revision_date": "2026-11-26T03:45:19+00:00",
+      "source_sha256": "619c1f26aaaac4988913c9133f4337c73d5a3869622d3e61faa4dd0b580a4874",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-50012.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "squid as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_8:squid",
+          "relationship_pointer": "/product_tree/relationships/16/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/16"
+        },
+        {
+          "canonical_product": "squid.src as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_8:squid.src",
+          "relationship_pointer": "/product_tree/relationships/17/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/17"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-0665",
+      "item_id": "26dcb03fa02c77be2264",
+      "product": "libcurl on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-26T11:38:15+00:00",
+      "source_sha256": "34699f75f36a04b6f9a276dc3e46c83096d3ff1445f1514335c1c4502962758e",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-0665.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "libcurl as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:libcurl",
+          "relationship_pointer": "/product_tree/relationships/13/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/13"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-109976",
+      "item_id": "2ae00d781c295dc5a91e",
+      "product": "clevis on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-12-02T11:03:15+00:00",
+      "source_sha256": "46b1f8d0d3bdff7308a8083f1a517a2f1d11bf153a48ab18ce00da427fc3f063",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-109976.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "clevis.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:clevis.src",
+          "relationship_pointer": "/product_tree/relationships/51/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/4"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-79699",
+      "item_id": "33e3a47cefe840021c19",
+      "product": "podman on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-25T17:27:07+00:00",
+      "source_sha256": "b33ec1e31ecedb12d72dd961d7e42bbc713a960911ca5489662345e3cbfe9114",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-79699.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "podman as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_10:podman",
+          "relationship_pointer": "/product_tree/relationships/11/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/11"
+        },
+        {
+          "canonical_product": "podman.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:podman.src",
+          "relationship_pointer": "/product_tree/relationships/15/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/15"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-22185",
+      "item_id": "35b7c08a09168ecf1e60",
+      "product": "openldap on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-24T11:11:18+00:00",
+      "source_sha256": "a9d81bb5e9611f66db53a3bf8cd5dd48b60c84ba5c4d1300e1876dc599c34ce2",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-22185.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "openldap.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:openldap.src",
+          "relationship_pointer": "/product_tree/relationships/3/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/3"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-32239",
+      "item_id": "3670e426cad5d665172c",
+      "product": "capnproto on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-26T03:34:02+00:00",
+      "source_sha256": "68be5690febb80dd1e6210b5e0e4bee990d85de74fe7fa1045e0ed5e8ede9949",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-32239.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "capnproto.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:capnproto.src",
+          "relationship_pointer": "/product_tree/relationships/2/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-6474",
+      "item_id": "36779232e649f964433d",
+      "product": "postgresql on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-26T22:13:32+00:00",
+      "source_sha256": "f8d3e14364608e4957fbba6bcd7c8710d02bfc20c234988a38c83a502db741d7",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-6474.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "postgresql as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_9:postgresql",
+          "relationship_pointer": "/product_tree/relationships/2161/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/68"
+        },
+        {
+          "canonical_product": "postgresql.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:postgresql.src",
+          "relationship_pointer": "/product_tree/relationships/2176/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/83"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-24855",
+      "item_id": "373e422c6d2d226ca74f",
+      "product": "libxslt on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-04T21:32:29+00:00",
+      "source_sha256": "09b3ba1e3d2da0bac657fdedf1215557070d8c8d371fe6f8e04d54460b3e0fcc",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-24855.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "libxslt as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:libxslt",
+          "relationship_pointer": "/product_tree/relationships/3405/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        },
+        {
+          "canonical_product": "libxslt.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:libxslt.src",
+          "relationship_pointer": "/product_tree/relationships/3408/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/3"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-2857",
+      "item_id": "38b875e7c75d465f9c9a",
+      "product": "firefox on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-26T11:38:50+00:00",
+      "source_sha256": "02a3addc9cc456fc12ece144d2018d50da5c08dcb0e2f4f1953044c8f5a43f8a",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-2857.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "firefox as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:firefox",
+          "relationship_pointer": "/product_tree/relationships/2/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/2"
+        },
+        {
+          "canonical_product": "firefox.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:firefox.src",
+          "relationship_pointer": "/product_tree/relationships/3/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/3"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-2797",
+      "item_id": "3b008abc58ef3fe9f7a6",
+      "product": "firefox on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-23T15:12:55+00:00",
+      "source_sha256": "b8017dee501f942eeffc4fc277f766b2fbf7f922e4e05b61ddb989cfaf8de280",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-2797.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "firefox as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:firefox",
+          "relationship_pointer": "/product_tree/relationships/5/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/5"
+        },
+        {
+          "canonical_product": "firefox.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:firefox.src",
+          "relationship_pointer": "/product_tree/relationships/6/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/6"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-133557",
+      "item_id": "3d057d57f34c7c08b152",
+      "product": "unbound on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-12-11T22:37:30+00:00",
+      "source_sha256": "ff9bb5a602acf65b8ff008bec3bc6561b1715c1410c47d81f10f87e230ab3caf",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-133557.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "unbound as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:unbound",
+          "relationship_pointer": "/product_tree/relationships/38/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/13"
+        },
+        {
+          "canonical_product": "unbound.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:unbound.src",
+          "relationship_pointer": "/product_tree/relationships/42/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/17"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-4802",
+      "item_id": "3e3c870a83ec3651cccb",
+      "product": "cockpit on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-26T14:11:31+00:00",
+      "source_sha256": "f49b76e1ae4ed82e712262a00754646e6b29e3216489444ee38aaaaccf34785a",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-4802.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "cockpit as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:cockpit",
+          "relationship_pointer": "/product_tree/relationships/296/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+        },
+        {
+          "canonical_product": "cockpit.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:cockpit.src",
+          "relationship_pointer": "/product_tree/relationships/302/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/6"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-34085",
+      "item_id": "4f344912c9df59b330fc",
+      "product": "fontconfig on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-24T21:32:42+00:00",
+      "source_sha256": "5c10f2d6955c2d58aa398a079a3a77aca1077bac05763a900f04dfab644fe2a8",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-34085.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "fontconfig as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:fontconfig",
+          "relationship_pointer": "/product_tree/relationships/12/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/3"
+        },
+        {
+          "canonical_product": "fontconfig.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:fontconfig.src",
+          "relationship_pointer": "/product_tree/relationships/15/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/6"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-50613",
+      "item_id": "565879beb80f1cd9f897",
+      "product": "libsndfile on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-24T05:50:32+00:00",
+      "source_sha256": "f8e4839e45d556698b71c32a7864be40ee87098fea8f36a9be74c48a4de022b2",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-50613.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "libsndfile as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_9:libsndfile",
+          "relationship_pointer": "/product_tree/relationships/14/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/12"
+        },
+        {
+          "canonical_product": "libsndfile.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:libsndfile.src",
+          "relationship_pointer": "/product_tree/relationships/17/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/15"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-9675",
+      "item_id": "59afae852b58f268d550",
+      "product": "buildah on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-26T13:34:23+00:00",
+      "source_sha256": "3d60f315cf13c6f6ae7f72f51ad13ceaa4d70ec45606863879911dab87ff6a47",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-9675.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "buildah as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_10:buildah",
+          "relationship_pointer": "/product_tree/relationships/6308/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/3617"
+        },
+        {
+          "canonical_product": "buildah.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:buildah.src",
+          "relationship_pointer": "/product_tree/relationships/6310/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/3619"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-15176",
+      "item_id": "6649543d0240b5a2e3bd",
+      "product": "nginx on Red Hat Enterprise Linux 8",
+      "revision_date": "2026-12-10T04:43:02+00:00",
+      "source_sha256": "c3f10e4a471b986c3aa44246d92a46c7564562753df1512c6782ea8720173d37",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-15176.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "nginx as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_8:nginx",
+          "relationship_pointer": "/product_tree/relationships/1296/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/73"
+        },
+        {
+          "canonical_product": "nginx.src as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_8:nginx.src",
+          "relationship_pointer": "/product_tree/relationships/1305/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/82"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-93523",
+      "item_id": "66bb387f9259ccd4c1f4",
+      "product": "xorg-x11-server on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-12-01T07:33:34+00:00",
+      "source_sha256": "505f3f0811a5b4582883d795ead5f6c10dcf70aabaa458102fccafb36873f43b",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-93523.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "xorg-x11-server.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:xorg-x11-server.src",
+          "relationship_pointer": "/product_tree/relationships/1213/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/13"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-40015",
+      "item_id": "66e79f5f9fca7abc4b5a",
+      "product": "dovecot on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-24T20:49:12+00:00",
+      "source_sha256": "cf6595f2aa8dec55980323d536b42385d036814901a741818cf390330457110e",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-40015.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "dovecot as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:dovecot",
+          "relationship_pointer": "/product_tree/relationships/12/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/12"
+        },
+        {
+          "canonical_product": "dovecot.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:dovecot.src",
+          "relationship_pointer": "/product_tree/relationships/17/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/17"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-25112",
+      "item_id": "680b2245a91c55e92b71",
+      "product": "exiv2 on Red Hat Enterprise Linux 8",
+      "revision_date": "2026-11-26T03:23:32+00:00",
+      "source_sha256": "961cadcaebab6b1a9793901986e5eb335ce3a9e8fb519a765ad37e108dbd46c6",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-25112.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "exiv2 as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_8:exiv2",
+          "relationship_pointer": "/product_tree/relationships/14/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/14"
+        },
+        {
+          "canonical_product": "exiv2.src as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_8:exiv2.src",
+          "relationship_pointer": "/product_tree/relationships/18/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/18"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-43226",
+      "item_id": "6b5f7d18dd152f6dc458",
+      "product": "kernel on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-24T11:03:44+00:00",
+      "source_sha256": "f9ca94f14520d37e8d7e38d9c2791377aaae8ea14d2ca2b833b4b8133ddbd8cc",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-43226.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "kernel as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:kernel",
+          "relationship_pointer": "/product_tree/relationships/92/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/78"
+        },
+        {
+          "canonical_product": "kernel.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:kernel.src",
+          "relationship_pointer": "/product_tree/relationships/116/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/102"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-31180",
+      "item_id": "6b94dee8865b06b5c47d",
+      "product": "gnuplot on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-26T04:36:44+00:00",
+      "source_sha256": "3aabdab47c031eb40cfddba2d70c1786593cb115dbaed3e0ad2f40be5a1d536c",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-31180.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "gnuplot.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:gnuplot.src",
+          "relationship_pointer": "/product_tree/relationships/13/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/13"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-91769",
+      "item_id": "6c694fe543957b3996bd",
+      "product": "php on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-26T04:02:45+00:00",
+      "source_sha256": "e236cf2ac1401690cc1fa90e43669c2bd4497e40a3ff456c204cb61bab8d472f",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-91769.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "php as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:php",
+          "relationship_pointer": "/product_tree/relationships/410/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/52"
+        },
+        {
+          "canonical_product": "php.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:php.src",
+          "relationship_pointer": "/product_tree/relationships/437/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/79"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-116156",
+      "item_id": "7143f15e781bf58ff63f",
+      "product": "ImageMagick on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-06T17:51:26+00:00",
+      "source_sha256": "0421bf24eff386eed46cf382bc18b2cd9d20fd638317dfc004b3fe968d0307ab",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-116156.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "ImageMagick as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:ImageMagick",
+          "relationship_pointer": "/product_tree/relationships/0/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        },
+        {
+          "canonical_product": "ImageMagick.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:ImageMagick.src",
+          "relationship_pointer": "/product_tree/relationships/6/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/6"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-57822",
+      "item_id": "794cfa6ba78a4ed1c2ed",
+      "product": "raptor on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-24T05:31:56+00:00",
+      "source_sha256": "3bb2b43e55d210957b1b6678dae5a9688eda258e46e7a22d24a9803015cc0eb6",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-57822.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "raptor as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:raptor",
+          "relationship_pointer": "/product_tree/relationships/0/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        },
+        {
+          "canonical_product": "raptor.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:raptor.src",
+          "relationship_pointer": "/product_tree/relationships/2/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-45582",
+      "item_id": "7b39efe05ac3da5c11ec",
+      "product": "tar on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-26T21:15:36+00:00",
+      "source_sha256": "a2719683fbdbbcf7e7c0b83309fa67910de24b8aaebbd7f808469cb09c0eb518",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-45582.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "tar.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:tar.src",
+          "relationship_pointer": "/product_tree/relationships/129/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-113868",
+      "item_id": "7c1435edc283c352d199",
+      "product": "thunderbird on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-24T09:55:46+00:00",
+      "source_sha256": "fabda1c593a43f1bcfaa0dbb23aa408b53198b6749956d1b6c411efc884f1ecc",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-113868.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "thunderbird as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_9:thunderbird",
+          "relationship_pointer": "/product_tree/relationships/4/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/4"
+        },
+        {
+          "canonical_product": "thunderbird.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:thunderbird.src",
+          "relationship_pointer": "/product_tree/relationships/5/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/5"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-107784",
+      "item_id": "7e3d845f49f719094d48",
+      "product": "python on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-27T03:28:38+00:00",
+      "source_sha256": "afa3c578c36fc9051e8d2db5140b8ad4db0e6f5b15d871d0d71dcdd2ddd1e7cd",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-107784.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "python as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:python",
+          "relationship_pointer": "/product_tree/relationships/31/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/31"
+        },
+        {
+          "canonical_product": "python.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:python.src",
+          "relationship_pointer": "/product_tree/relationships/37/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/37"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-28690",
+      "item_id": "82097bed867d5bc82359",
+      "product": "ImageMagick on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-07T04:33:04+00:00",
+      "source_sha256": "f053bb390aad77412d5d5aa5c8b0c0f492c44d1d2ae3be71ac8d7d9e1bf7eec1",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-28690.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "ImageMagick as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:ImageMagick",
+          "relationship_pointer": "/product_tree/relationships/7/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/7"
+        },
+        {
+          "canonical_product": "ImageMagick.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:ImageMagick.src",
+          "relationship_pointer": "/product_tree/relationships/13/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/13"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-100812",
+      "item_id": "8506e0ba16367a6c53fb",
+      "product": "firefox on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-24T09:45:54+00:00",
+      "source_sha256": "43d00a90f4e19a3d14027d55005b94715054a91edcb6f60d0efcfb6d27df40f3",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-100812.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "firefox as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:firefox",
+          "relationship_pointer": "/product_tree/relationships/3/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/3"
+        },
+        {
+          "canonical_product": "firefox.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:firefox.src",
+          "relationship_pointer": "/product_tree/relationships/4/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/4"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-11234",
+      "item_id": "8562b8fbc102d327ca37",
+      "product": "qemu-kvm on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-23T03:26:40+00:00",
+      "source_sha256": "f23dfce9bc23b07b0807ce5d4447244a3f0b6d1a5e5ef0c841641d27f070e78a",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-11234.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "qemu-kvm as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:qemu-kvm",
+          "relationship_pointer": "/product_tree/relationships/3212/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/3"
+        },
+        {
+          "canonical_product": "qemu-kvm.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:qemu-kvm.src",
+          "relationship_pointer": "/product_tree/relationships/3214/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/5"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-34714",
+      "item_id": "89003bb61c5f2a4cbbd9",
+      "product": "vim on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-23T15:33:12+00:00",
+      "source_sha256": "70e5d04c67a52098629a23b67c0cfad5f76e300b1db0a06ea7ef8783d43d556c",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-34714.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "vim.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:vim.src",
+          "relationship_pointer": "/product_tree/relationships/31/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/31"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-42009",
+      "item_id": "897391f8fa49a081fe66",
+      "product": "gnutls on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-26T14:24:37+00:00",
+      "source_sha256": "099b57cb4aa10c66fdb528f82bae91f387b56d3d1950088369cfd55107fc4378",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-42009.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "gnutls as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:gnutls",
+          "relationship_pointer": "/product_tree/relationships/965/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/63"
+        },
+        {
+          "canonical_product": "gnutls.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:gnutls.src",
+          "relationship_pointer": "/product_tree/relationships/969/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/67"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-24968",
+      "item_id": "8990adae87fdce3c9133",
+      "product": "microcode_ctl on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-26T04:27:29+00:00",
+      "source_sha256": "44494576148c0dad06fa1c27fca8086522eb39f04ea0fd6bb007187d3110ec7f",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-24968.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "microcode_ctl as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_10:microcode_ctl",
+          "relationship_pointer": "/product_tree/relationships/664/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/660"
+        },
+        {
+          "canonical_product": "microcode_ctl.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:microcode_ctl.src",
+          "relationship_pointer": "/product_tree/relationships/665/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/661"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-56826",
+      "item_id": "8c19398c7b9f79ad8633",
+      "product": "openjpeg on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-26T04:33:16+00:00",
+      "source_sha256": "6f9b3bdec8a13660decaf24877727a631b2aa37c9d900409562a8f6d955b7f65",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-56826.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "openjpeg as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:openjpeg",
+          "relationship_pointer": "/product_tree/relationships/54/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/4"
+        },
+        {
+          "canonical_product": "openjpeg.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:openjpeg.src",
+          "relationship_pointer": "/product_tree/relationships/57/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/7"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-120061",
+      "item_id": "8e67b6647817d7b03865",
+      "product": "postgresql-odbc on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-12-15T17:06:12+00:00",
+      "source_sha256": "1db684664efb53436e6e72c104da50b5670a97a3776cee3e2326775ec407221e",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-120061.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "postgresql-odbc.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:postgresql-odbc.src",
+          "relationship_pointer": "/product_tree/relationships/77/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-57231",
+      "item_id": "8fff8d45ddd08b032951",
+      "product": "podman on Red Hat Enterprise Linux 8",
+      "revision_date": "2026-11-26T14:32:44+00:00",
+      "source_sha256": "1311d24566f85ea6c7cd59692049b3efbdc2dfab6f494f224eab4a9c0c4e39eb",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-57231.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "podman as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_8:podman",
+          "relationship_pointer": "/product_tree/relationships/1871/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        },
+        {
+          "canonical_product": "podman.src as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_8:podman.src",
+          "relationship_pointer": "/product_tree/relationships/1879/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/8"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-40469",
+      "item_id": "92e242c484ca8a1f24eb",
+      "product": "gawk on Red Hat Enterprise Linux 8",
+      "revision_date": "2026-11-24T20:50:08+00:00",
+      "source_sha256": "26d303700fd8ac4ec7277c46a20782607dd10f1fda8b29c714de25b4df58157f",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-40469.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "gawk as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_8:gawk",
+          "relationship_pointer": "/product_tree/relationships/23/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/4"
+        },
+        {
+          "canonical_product": "gawk.src as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_8:gawk.src",
+          "relationship_pointer": "/product_tree/relationships/24/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/5"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-136414",
+      "item_id": "93e9be33c7e95b67daf2",
+      "product": "appstream on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-12-03T12:48:13+00:00",
+      "source_sha256": "d8ac352c78150a416e25376aa3ef58947ae5e670eb61ff304d7aa4c706e1ac28",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-136414.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "appstream.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:appstream.src",
+          "relationship_pointer": "/product_tree/relationships/5/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/5"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-100074",
+      "item_id": "9bbb14d5c6718006d56b",
+      "product": "kernel on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-25T15:10:44+00:00",
+      "source_sha256": "2be35be77302ff215ad12b29a48263473bb28e13ed8e95b87d241e7a0ec2fc8e",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-100074.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "kernel as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:kernel",
+          "relationship_pointer": "/product_tree/relationships/77/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+        },
+        {
+          "canonical_product": "kernel.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:kernel.src",
+          "relationship_pointer": "/product_tree/relationships/88/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/11"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-93070",
+      "item_id": "9be5054074f47dc89f14",
+      "product": "kernel on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-24T21:56:53+00:00",
+      "source_sha256": "95b07ac8f0db54666c437df288f189b2b2f437d7561ee8643e22ca6ae38ff77f",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-93070.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "kernel as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_10:kernel",
+          "relationship_pointer": "/product_tree/relationships/0/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        },
+        {
+          "canonical_product": "kernel.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:kernel.src",
+          "relationship_pointer": "/product_tree/relationships/71/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/71"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-112282",
+      "item_id": "9f2df60317517a74a0f8",
+      "product": "libbluray on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-24T09:54:47+00:00",
+      "source_sha256": "29373a8c982b0623725a6991457f9c2babeaba0d9cc3471edb91516e1bf73cdb",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-112282.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "libbluray.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:libbluray.src",
+          "relationship_pointer": "/product_tree/relationships/1/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-132138",
+      "item_id": "9f6fce97738cf78c69ed",
+      "product": "cyrus-sasl on Red Hat Enterprise Linux 8",
+      "revision_date": "2026-11-24T10:24:48+00:00",
+      "source_sha256": "d0eb149afa26354059db767e97a253f650f1ff4ad56275d84930e9d9c3671fea",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-132138.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "cyrus-sasl as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_8:cyrus-sasl",
+          "relationship_pointer": "/product_tree/relationships/32/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/32"
+        },
+        {
+          "canonical_product": "cyrus-sasl.src as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_8:cyrus-sasl.src",
+          "relationship_pointer": "/product_tree/relationships/43/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/43"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-40054",
+      "item_id": "a2634dfaeeb3b287f583",
+      "product": "kernel on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-25T14:54:34+00:00",
+      "source_sha256": "81d454a7f34293816640797aa7aa8e1020cb99c9017890af14eb769a996c419c",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-40054.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "kernel as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_10:kernel",
+          "relationship_pointer": "/product_tree/relationships/0/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+        },
+        {
+          "canonical_product": "kernel.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:kernel.src",
+          "relationship_pointer": "/product_tree/relationships/71/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/71"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-105483",
+      "item_id": "a4d3d0827b8e6ff015af",
+      "product": "nodejs on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-12-02T15:45:20+00:00",
+      "source_sha256": "24495f30c766ddfc8d52e4677823a510fbd1a903de58ba30725192d323662621",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-105483.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "nodejs as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_10:nodejs",
+          "relationship_pointer": "/product_tree/relationships/266/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/9"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-120831",
+      "item_id": "a893f84f9c7ab9443ff5",
+      "product": "libslirp on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-24T10:38:05+00:00",
+      "source_sha256": "41456f96ea5ec24648907cc46e90ef6d396e3ea4664b759e7edfc5884797a3e4",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-120831.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "libslirp.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:libslirp.src",
+          "relationship_pointer": "/product_tree/relationships/1/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-44928",
+      "item_id": "ac8887bdf006144286a2",
+      "product": "uriparser on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-12-14T21:51:16+00:00",
+      "source_sha256": "4caa2327172483045eaa79b7d52cbdc9179044ff9f45ff3a8f15c8eeea6aa533",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-44928.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "uriparser as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:uriparser",
+          "relationship_pointer": "/product_tree/relationships/26/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        },
+        {
+          "canonical_product": "uriparser.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:uriparser.src",
+          "relationship_pointer": "/product_tree/relationships/28/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-8715",
+      "item_id": "af25ab79a69efa9f0bee",
+      "product": "postgresql on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-26T13:42:22+00:00",
+      "source_sha256": "be58d815b6efb6eb755cd07b7e7fc2c6f8fc7e7cf6e5a8f5f4d2c604188455c2",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-8715.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "postgresql as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:postgresql",
+          "relationship_pointer": "/product_tree/relationships/2801/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        },
+        {
+          "canonical_product": "postgresql.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:postgresql.src",
+          "relationship_pointer": "/product_tree/relationships/2811/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/10"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-71219",
+      "item_id": "b0d649d1a1e7c439e4f8",
+      "product": "gfs2-utils on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-26T04:03:50+00:00",
+      "source_sha256": "e9cf848670a7d3ccaa793a2044995342cf7572bec58025a2692fcee63b90ea82",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-71219.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "gfs2-utils.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:gfs2-utils.src",
+          "relationship_pointer": "/product_tree/relationships/0/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-76163",
+      "item_id": "b1117062f9326a2cbeed",
+      "product": "bind on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-23T15:52:04+00:00",
+      "source_sha256": "641b666606e65f0fbd6d91bde733f67af3107a56a52425ae0a5900f228aeefe6",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-76163.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "bind as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_9:bind",
+          "relationship_pointer": "/product_tree/relationships/76/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/61"
+        },
+        {
+          "canonical_product": "bind.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:bind.src",
+          "relationship_pointer": "/product_tree/relationships/85/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/70"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-117877",
+      "item_id": "b1df66a2b7ede3d2ebe0",
+      "product": "firefox on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-12-02T16:43:49+00:00",
+      "source_sha256": "6912697e4c0ebfa929bf9ed3cd1b29374f5adf38eab474511870961eab3f5a83",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-117877.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "firefox as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:firefox",
+          "relationship_pointer": "/product_tree/relationships/315/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/2"
+        },
+        {
+          "canonical_product": "firefox.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:firefox.src",
+          "relationship_pointer": "/product_tree/relationships/316/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/3"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-95818",
+      "item_id": "b3ce455be11158bbbf23",
+      "product": "glibc on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-12-15T22:50:01+00:00",
+      "source_sha256": "9214343e58f81316855b03289f07bf677415ba712a75a925cbd1cd7c8f8a4a02",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-95818.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "glibc as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:glibc",
+          "relationship_pointer": "/product_tree/relationships/5510/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/13"
+        },
+        {
+          "canonical_product": "glibc.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:glibc.src",
+          "relationship_pointer": "/product_tree/relationships/5516/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/19"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-47544",
+      "item_id": "bd78c13b0a7ac5ced8db",
+      "product": "gstreamer1-plugins-good on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-26T03:53:39+00:00",
+      "source_sha256": "3bb47b8ba5dcd5a00db271472f2a955e12a55e1de60c50050c78c6b0b0660cc8",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-47544.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "gstreamer1-plugins-good as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_10:gstreamer1-plugins-good",
+          "relationship_pointer": "/product_tree/relationships/31/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+        },
+        {
+          "canonical_product": "gstreamer1-plugins-good.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:gstreamer1-plugins-good.src",
+          "relationship_pointer": "/product_tree/relationships/33/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-35094",
+      "item_id": "bd848e350cd8f344a2d4",
+      "product": "libinput on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-24T21:36:26+00:00",
+      "source_sha256": "b69d83de9e58a54a798eb952720bd3a6122fb8bbff98fcf9680929234096a7aa",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-35094.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "libinput as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:libinput",
+          "relationship_pointer": "/product_tree/relationships/4/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/4"
+        },
+        {
+          "canonical_product": "libinput.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:libinput.src",
+          "relationship_pointer": "/product_tree/relationships/6/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/6"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-66293",
+      "item_id": "bf8025817d68e3e64cfc",
+      "product": "libpng on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-26T13:53:33+00:00",
+      "source_sha256": "9a37abb5a440564b1c242fd2644b995bdc0f5f9666ccbf356efa093fe684a54d",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-66293.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "libpng as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:libpng",
+          "relationship_pointer": "/product_tree/relationships/614/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/81"
+        },
+        {
+          "canonical_product": "libpng.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:libpng.src",
+          "relationship_pointer": "/product_tree/relationships/617/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/84"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-54920",
+      "item_id": "c294129534c0af288fa2",
+      "product": "OpenEXR on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-24T17:06:40+00:00",
+      "source_sha256": "27ad9bf791e1c8c018282045a5f4a37ce5a1fc06c328d5719b3b9b77110c6fb1",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-54920.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "OpenEXR as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:OpenEXR",
+          "relationship_pointer": "/product_tree/relationships/7/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/7"
+        },
+        {
+          "canonical_product": "OpenEXR.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:OpenEXR.src",
+          "relationship_pointer": "/product_tree/relationships/10/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/10"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-34589",
+      "item_id": "c92fa35ef4fe309ae9e8",
+      "product": "OpenEXR on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-23T15:33:08+00:00",
+      "source_sha256": "0820b2e24b22269cb4d179cd95edf060d31b64e6fb630feef38db6ce776f21f8",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-34589.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "OpenEXR.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:OpenEXR.src",
+          "relationship_pointer": "/product_tree/relationships/3/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-118490",
+      "item_id": "c96fba0c875a48d93fe8",
+      "product": "qemu-kvm on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-12-15T18:09:33+00:00",
+      "source_sha256": "15d5ed60d835a00f315274b67c6e72d5e0dc87bafb7822c1f39e062bf9a1fb91",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-118490.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "qemu-kvm as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:qemu-kvm",
+          "relationship_pointer": "/product_tree/relationships/24/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/3"
+        },
+        {
+          "canonical_product": "qemu-kvm.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:qemu-kvm.src",
+          "relationship_pointer": "/product_tree/relationships/26/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/5"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-52473",
+      "item_id": "ca122947eaf8dd5caf24",
+      "product": "liboqs on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-24T10:49:45+00:00",
+      "source_sha256": "d1f8ef972d051e14ee3e36df7e36a1b9cf154a75b84ca29f1d028aad779f62d4",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-52473.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "liboqs.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:liboqs.src",
+          "relationship_pointer": "/product_tree/relationships/1/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/1"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-76235",
+      "item_id": "d000719bee056ac485f7",
+      "product": "cockpit-ws on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-26T22:41:09+00:00",
+      "source_sha256": "1d65580d0a622b2f8c9e8a3a623617c509393d8f8713b310911fa1725bd1bf96",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-76235.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "cockpit-ws as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:cockpit-ws",
+          "relationship_pointer": "/product_tree/relationships/309/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/5"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-90994",
+      "item_id": "d2c4755ab78466933935",
+      "product": "sssd on Red Hat Enterprise Linux 8",
+      "revision_date": "2026-11-24T21:48:29+00:00",
+      "source_sha256": "ccc66c6025f321906c02c676a37cfb6df9efd79236574eae12d2917bef806c34",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-90994.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "sssd as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_8:sssd",
+          "relationship_pointer": "/product_tree/relationships/111/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/111"
+        },
+        {
+          "canonical_product": "sssd.src as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_8:sssd.src",
+          "relationship_pointer": "/product_tree/relationships/129/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/129"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-93536",
+      "item_id": "d4c17f8e9d94e5287f24",
+      "product": "xorg-x11-server on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-26T03:39:18+00:00",
+      "source_sha256": "05769bcf9603b5d2ea56ea4f380a268eb9fa99a6c2b6f31972f70a82366f16b1",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-93536.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "xorg-x11-server.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:xorg-x11-server.src",
+          "relationship_pointer": "/product_tree/relationships/74/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/74"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-66199",
+      "item_id": "d5ecfe5372daa33bdad2",
+      "product": "openssl on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-25T16:52:19+00:00",
+      "source_sha256": "97e439d393674217da09a010b370fe95361051a5da847236ac0bd1ad3701f4d0",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-66199.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "openssl as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:openssl",
+          "relationship_pointer": "/product_tree/relationships/149/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/15"
+        },
+        {
+          "canonical_product": "openssl.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:openssl.src",
+          "relationship_pointer": "/product_tree/relationships/153/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/19"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-31950",
+      "item_id": "db42780dcc695af36304",
+      "product": "frr on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-26T03:22:38+00:00",
+      "source_sha256": "296c1ecc5b5b449042505561185bd09cbc8f2e14ed0dea507712945c2eebf25e",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-31950.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "frr as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_10:frr",
+          "relationship_pointer": "/product_tree/relationships/0/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+        },
+        {
+          "canonical_product": "frr.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:frr.src",
+          "relationship_pointer": "/product_tree/relationships/2/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-8973",
+      "item_id": "e066603c67d0511ab5c9",
+      "product": "firefox on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-23T15:30:36+00:00",
+      "source_sha256": "a0d82989b1cf6fdfbce3689099fb8d3bbf26fd146f7874565366457bcc4bfb51",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-8973.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "firefox as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_9:firefox",
+          "relationship_pointer": "/product_tree/relationships/18/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/18"
+        },
+        {
+          "canonical_product": "firefox.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:firefox.src",
+          "relationship_pointer": "/product_tree/relationships/20/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/20"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-77955",
+      "item_id": "e07b8fe077610c105c93",
+      "product": "unbound on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-11-26T04:14:15+00:00",
+      "source_sha256": "04352dcaa0db8c4149a8ed8ee2e562e78262e8d9c0e193711535f469ebdaa1c1",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-77955.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "unbound as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:unbound",
+          "relationship_pointer": "/product_tree/relationships/30/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/5"
+        },
+        {
+          "canonical_product": "unbound.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:unbound.src",
+          "relationship_pointer": "/product_tree/relationships/34/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/9"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-17544",
+      "item_id": "e12b389b69988315fc57",
+      "product": "php on Red Hat Enterprise Linux 9",
+      "revision_date": "2026-11-23T14:41:09+00:00",
+      "source_sha256": "60f6fa08291085ab269c69a2058b88c0c743b29f7216d7ab536ad42a4f31c90f",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-17544.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "php as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_9:php",
+          "relationship_pointer": "/product_tree/relationships/432/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/146"
+        },
+        {
+          "canonical_product": "php.src as a component of Red Hat Enterprise Linux 9",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_9:php.src",
+          "relationship_pointer": "/product_tree/relationships/505/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/219"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2025-27613",
+      "item_id": "e5c43b91e3435a26ebb3",
+      "product": "gitk on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-05T15:27:21+00:00",
+      "source_sha256": "2c49191f03e87a00a7c0f6fba99d3ecaf7faf84592dbc5c686f1905fde68dbbf",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-27613.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "gitk as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:gitk",
+          "relationship_pointer": "/product_tree/relationships/160/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/10"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-84639",
+      "item_id": "e779cafc64a89ac199ef",
+      "product": "thunderbird on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-26T15:07:41+00:00",
+      "source_sha256": "2d8f6bed550d69b0f9c4070844bd1d6ce148f98a58fce7d543cb5d985446b69d",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-84639.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "thunderbird as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:thunderbird",
+          "relationship_pointer": "/product_tree/relationships/119/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/1"
+        },
+        {
+          "canonical_product": "thunderbird.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:thunderbird.src",
+          "relationship_pointer": "/product_tree/relationships/120/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/2"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-18047",
+      "item_id": "ed711bbd7d16f11f4459",
+      "product": "dogtag-pki on Red Hat Enterprise Linux 10",
+      "revision_date": "2026-11-24T10:19:27+00:00",
+      "source_sha256": "9647a3b0fa74c9583e4887cee3645287aabc3445d4e56066b2eea0c958e8ba12",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-18047.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "dogtag-pki.src as a component of Red Hat Enterprise Linux 10",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_10:dogtag-pki.src",
+          "relationship_pointer": "/product_tree/relationships/4/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/4"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-67693",
+      "item_id": "ef0a870d73d22239d866",
+      "product": "gnutls on Red Hat Enterprise Linux 8",
+      "revision_date": "2026-12-10T10:12:42+00:00",
+      "source_sha256": "0f8360c19dc875db9b1976c422de2991bd4137a902c39334e0ed280c6a7db744",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-67693.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "gnutls as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_8:gnutls",
+          "relationship_pointer": "/product_tree/relationships/18/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/18"
+        },
+        {
+          "canonical_product": "gnutls.src as a component of Red Hat Enterprise Linux 8",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_8:gnutls.src",
+          "relationship_pointer": "/product_tree/relationships/23/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/23"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143352",
+      "item_id": "f591af17eecf48792b43",
+      "product": "kernel on Red Hat Enterprise Linux 7",
+      "revision_date": "2026-12-03T19:13:00+00:00",
+      "source_sha256": "625eb38722bbcf0942742b7e7ab834d996c00cdd64c339872265039dc5651caf",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-143352.json",
+      "status": "NOT_AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "kernel as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_7:kernel",
+          "relationship_pointer": "/product_tree/relationships/92/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/1"
+        },
+        {
+          "canonical_product": "kernel.src as a component of Red Hat Enterprise Linux 7",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_7:kernel.src",
+          "relationship_pointer": "/product_tree/relationships/116/full_product_name",
+          "status": "NOT_AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/25"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-47104",
+      "item_id": "f68fbc34204eb37d9f20",
+      "product": "libusb on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-24T11:38:42+00:00",
+      "source_sha256": "4865cc2bada20266c0bdac33e9e4d48ac588baf6933b1712b658bec06713b125",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-47104.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "libusb.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:libusb.src",
+          "relationship_pointer": "/product_tree/relationships/17/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/4"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2024-12088",
+      "item_id": "fd77229999f6e401855b",
+      "product": "rsync on Red Hat Enterprise Linux 6",
+      "revision_date": "2026-11-05T11:44:53+00:00",
+      "source_sha256": "9f87c7a295e5cdc1df75fa7632f6fe132054ffa8a1625ba044d3b75513abe6bc",
+      "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-12088.json",
+      "status": "AFFECTED",
+      "versions": [
+        {
+          "canonical_product": "rsync as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": false,
+          "product_id": "red_hat_enterprise_linux_6:rsync",
+          "relationship_pointer": "/product_tree/relationships/48/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/0"
+        },
+        {
+          "canonical_product": "rsync.src as a component of Red Hat Enterprise Linux 6",
+          "explicit_src_suffix": true,
+          "product_id": "red_hat_enterprise_linux_6:rsync.src",
+          "relationship_pointer": "/product_tree/relationships/49/full_product_name",
+          "status": "AFFECTED",
+          "status_pointer": "/vulnerabilities/0/product_status/known_affected/1"
+        }
+      ]
+    }
+  ],
+  "independent_human_reviews": 0,
+  "mismatches": [],
+  "review_items": 84,
+  "scope": "Published status for the named product at the archived document revision. Automated cross-check.",
+  "unresolved": [],
+  "verified": 84,
+  "with_both_product_variants": 58,
+  "with_only_src_suffix": 22
+}
