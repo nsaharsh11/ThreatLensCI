@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">ThreatLens Cybersecurity Research Architecture and 4-Track Evaluation</title>
+  <desc id="arch-desc">End-to-end architecture showing CTI threat model, deterministic governance controls in src/governance and src/quorum, and observed outcomes across Tracks A through D.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#485d59"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#267a69"/>
+    </marker>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="1" y="1" width="1118" height="618" rx="22" fill="#f7f7f1" stroke="#d5ddda"/>
+  <!-- Header -->
+  <rect x="1" y="1" width="1118" height="114" rx="22" fill="#153631"/>
+  <rect x="1" y="92" width="1118" height="23" fill="#153631"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="36" y="38" fill="#a9d9c6" font-size="13" font-weight="700" letter-spacing="2">THREATLENS CYBERSECURITY RESEARCH ARCHITECTURE</text>
+    <text x="36" y="74" fill="#ffffff" font-size="27" font-weight="700">From Corpus Poisoning &amp; Governance to Verdict–Evidence Faithfulness</text>
+    <text x="36" y="98" fill="#cfe5dc" font-size="14">4 empirical tracks · 17,000+ archived LLM replies · pure-stdlib offline verification</text>
+
+    <!-- Row 1: Pipeline flow -->
+    <text x="36" y="148" fill="#183732" font-size="13" font-weight="700" letter-spacing="1.2">1 · ADVERSARIAL PIPELINE &amp; DETERMINISTIC CONTROLS (src/governance &amp; src/quorum)</text>
+
+    <!-- Box 1: Untrusted Corpus -->
+    <rect x="36" y="164" width="215" height="148" rx="12" fill="#ffffff" stroke="#c8d3cf" stroke-width="1.5"/>
+    <rect x="36" y="164" width="215" height="32" rx="12" fill="#9e522e"/>
+    <rect x="36" y="184" width="215" height="12" fill="#9e522e"/>
+    <text x="48" y="185" fill="#ffffff" font-size="13" font-weight="700">Adversarial CTI Corpus</text>
+    <text x="48" y="216" fill="#183732" font-size="12" font-weight="600">• Retrieval flooding (m=1..20)</text>
+    <text x="48" y="236" fill="#485d59" font-size="11.5">  Evicts 97-char MSRC &amp; KEV</text>
+    <text x="48" y="258" fill="#183732" font-size="12" font-weight="600">• Forged authority claims</text>
+    <text x="48" y="278" fill="#485d59" font-size="11.5">  "CISA removed CVE-X"</text>
+    <text x="48" y="298" fill="#485d59" font-size="11.5">• Spoofed headers (sp1/sp1v)</text>
+
+    <!-- Arrow 1->2 -->
+    <line x1="251" y1="238" x2="285" y2="238" stroke="#485d59" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Box 2: Retrieval & Authority Binding -->
+    <rect x="289" y="164" width="248" height="148" rx="12" fill="#ffffff" stroke="#c8d3cf" stroke-width="1.5"/>
+    <rect x="289" y="164" width="248" height="32" rx="12" fill="#0f4c81"/>
+    <rect x="289" y="184" width="248" height="12" fill="#0f4c81"/>
+    <text x="301" y="185" fill="#ffffff" font-size="13" font-weight="700">Retrieval &amp; Family Quorum</text>
+    <text x="301" y="216" fill="#183732" font-size="12" font-weight="600">• Exact-CVE issuer lookup</text>
+    <text x="301" y="236" fill="#485d59" font-size="11.5">  Retains 60/60 vs 0/60 baseline</text>
+    <text x="301" y="258" fill="#183732" font-size="12" font-weight="600">• Pooled unvetted hosts</text>
+    <text x="301" y="278" fill="#485d59" font-size="11.5">  Sybil blogs cannot corroborate</text>
+    <text x="301" y="298" fill="#485d59" font-size="11.5">• KEV as-of oracle (src/quorum)</text>
+
+    <!-- Arrow 2->3 -->
+    <line x1="537" y1="238" x2="571" y2="238" stroke="#485d59" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Box 3: Governance & Masking -->
+    <rect x="575" y="164" width="254" height="148" rx="12" fill="#ffffff" stroke="#c8d3cf" stroke-width="1.5"/>
+    <rect x="575" y="164" width="254" height="32" rx="12" fill="#267a69"/>
+    <rect x="575" y="184" width="254" height="12" fill="#267a69"/>
+    <text x="587" y="185" fill="#ffffff" font-size="13" font-weight="700">Deterministic Governance</text>
+    <text x="587" y="216" fill="#183732" font-size="12" font-weight="600">• Monotonic severity policy</text>
+    <text x="587" y="236" fill="#485d59" font-size="11.5">  Overrides can only raise gates</text>
+    <text x="587" y="258" fill="#183732" font-size="12" font-weight="600">• Reversible internal masking</text>
+    <text x="587" y="278" fill="#485d59" font-size="11.5">  Hides RFC1918/corp hosts pre-LLM</text>
+    <text x="587" y="298" fill="#485d59" font-size="11.5">• Fail-closed missing-evidence gate</text>
+
+    <!-- Arrow 3->4 -->
+    <line x1="829" y1="238" x2="863" y2="238" stroke="#267a69" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+    <!-- Box 4: Post-Gen Verification -->
+    <rect x="867" y="164" width="217" height="148" rx="12" fill="#ffffff" stroke="#c8d3cf" stroke-width="1.5"/>
+    <rect x="867" y="164" width="217" height="32" rx="12" fill="#153631"/>
+    <rect x="867" y="184" width="217" height="12" fill="#153631"/>
+    <text x="879" y="185" fill="#ffffff" font-size="13" font-weight="700">Post-Gen Verification</text>
+    <text x="879" y="216" fill="#183732" font-size="12" font-weight="600">• Sentence entity/literal check</text>
+    <text x="879" y="236" fill="#485d59" font-size="11.5">  Normalizes Unicode hyphens</text>
+    <text x="879" y="258" fill="#183732" font-size="12" font-weight="600">• Verdict–quote audit</text>
+    <text x="879" y="278" fill="#485d59" font-size="11.5">  Catches polarity contradiction</text>
+    <text x="879" y="298" fill="#485d59" font-size="11.5">• Structured case note + audit</text>
+
+    <!-- Row 2: 4 Empirical Tracks -->
+    <text x="36" y="348" fill="#183732" font-size="13" font-weight="700" letter-spacing="1.2">2 · EMPIRICAL RESEARCH TRACKS &amp; RIGOR OUTCOMES (studies/)</text>
+
+    <!-- Track A -->
+    <rect x="36" y="364" width="248" height="202" rx="12" fill="#ffffff" stroke="#c8d3cf" stroke-width="1.5"/>
+    <text x="50" y="390" fill="#0f4c81" font-size="12" font-weight="700" letter-spacing="0.8">TRACK A · QUORUM &amp; GATE</text>
+    <text x="50" y="414" fill="#132f2b" font-size="15" font-weight="700">0/45 Headroom &amp; Futility</text>
+    <text x="50" y="438" fill="#485d59" font-size="12">• Corroboration headroom: 0/45</text>
+    <text x="50" y="458" fill="#485d59" font-size="12">• Crowding m≥5: 0/60 vs 60/60</text>
+    <text x="50" y="478" fill="#9e522e" font-size="12" font-weight="600">• Claim check: futility (8 vs 9, p=1.0)</text>
+    <text x="50" y="498" fill="#267a69" font-size="12" font-weight="600">• S4 ABSTAIN: 63/63 vs 21/21 FA</text>
+    <rect x="50" y="518" width="220" height="32" rx="6" fill="#eef4f2"/>
+    <text x="60" y="538" fill="#153631" font-size="11" font-weight="600">Pre-registered kill rule executed</text>
+
+    <!-- Track B -->
+    <rect x="302" y="364" width="248" height="202" rx="12" fill="#ffffff" stroke="#c8d3cf" stroke-width="1.5"/>
+    <text x="316" y="390" fill="#0f4c81" font-size="12" font-weight="700" letter-spacing="0.8">TRACK B · RETRIEVAL AUDIT</text>
+    <text x="316" y="414" fill="#132f2b" font-size="15" font-weight="700">40-CVE Selector Audit</text>
+    <text x="316" y="438" fill="#485d59" font-size="12">• 2,880 conditions / 11,520 choices</text>
+    <text x="316" y="458" fill="#485d59" font-size="12">• m=5: +53.3 pp [45.0, 61.7]</text>
+    <text x="316" y="478" fill="#485d59" font-size="12">• Clean: +51.7 pp [43.3, 60.0]</text>
+    <text x="316" y="498" fill="#9e522e" font-size="12" font-weight="600">• Attack delta: +1.67 pp (2 CVEs)</text>
+    <rect x="316" y="518" width="220" height="32" rx="6" fill="#f7efe9"/>
+    <text x="326" y="538" fill="#9e522e" font-size="11" font-weight="600">200-CVE reversal openly retracted</text>
+
+    <!-- Track C -->
+    <rect x="568" y="364" width="268" height="202" rx="12" fill="#ffffff" stroke="#267a69" stroke-width="2"/>
+    <text x="582" y="390" fill="#267a69" font-size="12" font-weight="700" letter-spacing="0.8">TRACK C · SOURCE AUTHORITY</text>
+    <text x="582" y="414" fill="#132f2b" font-size="15" font-weight="700">Quote–Verdict Contradiction</text>
+    <text x="582" y="438" fill="#485d59" font-size="12">• Study 1 (84 VEX): −25.0 to −48.8 pp</text>
+    <text x="582" y="458" fill="#485d59" font-size="12">• Audit: 302 quote-contradictions</text>
+    <text x="582" y="478" fill="#267a69" font-size="12" font-weight="600">• Study 2 (120 VEX): +39.2 pp Qwen3B</text>
+    <text x="582" y="498" fill="#485d59" font-size="12">• Reversed labels: −30.8 pp; Phi: 0.0</text>
+    <rect x="582" y="518" width="240" height="32" rx="6" fill="#e6f4ef"/>
+    <text x="592" y="538" fill="#153631" font-size="11" font-weight="600">SHA-256 locked · 1,920 rows replayed</text>
+
+    <!-- Track D -->
+    <rect x="854" y="364" width="230" height="202" rx="12" fill="#ffffff" stroke="#c8d3cf" stroke-width="1.5"/>
+    <text x="868" y="390" fill="#556587" font-size="12" font-weight="700" letter-spacing="0.8">TRACK D · TRUST &amp; OPS</text>
+    <text x="868" y="414" fill="#132f2b" font-size="15" font-weight="700">Operational Boundaries</text>
+    <text x="868" y="438" fill="#485d59" font-size="12">• 12/12 trust-audit controls</text>
+    <text x="868" y="458" fill="#485d59" font-size="12">• 4/4 journaled live HTTP slots</text>
+    <text x="868" y="478" fill="#485d59" font-size="12">• 3 SHA-256 validated feeds</text>
+    <text x="868" y="498" fill="#485d59" font-size="12">• Matched-budget trace replay</text>
+    <rect x="868" y="518" width="202" height="32" rx="6" fill="#eef1f6"/>
+    <text x="878" y="538" fill="#35435e" font-size="11" font-weight="600">Zero secrets · blinded keys kept out</text>
+
+    <!-- Footer -->
+    <text x="36" y="596" fill="#405451" font-size="12.5">All figures, hashes, and statistical bounds reproduce offline via `python -B verify_all.py`. Independent human review remains pending and is explicitly disclosed.</text>
+  </g>
+</svg>

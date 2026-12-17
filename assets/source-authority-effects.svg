@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="590" viewBox="0 0 1040 590" role="img" aria-labelledby="title desc">
+<title id="title">When the verdict contradicts the quotation</title>
+<desc id="desc">Paired effects on contradiction rate in the exploratory 120-case experiment. Qwen original instruction effect plus 39.2 points. Reversing label order reduced the effect by 30.8 points. Structured record effect plus 11.2 points. Phi original effect zero.</desc>
+<rect x="1" y="1" width="1038" height="588" rx="22" fill="#f7f7f1" stroke="#d5ddda"/>
+<rect x="1" y="1" width="1038" height="165" rx="22" fill="#153631"/>
+<rect x="1" y="144" width="1038" height="22" fill="#153631"/>
+<g font-family="system-ui, sans-serif">
+<text x="40" y="43" fill="#a9d9c6" font-size="16" font-weight="700" letter-spacing="2">SOURCE-AUTHORITY STUDY</text>
+<text x="39" y="89" fill="#ffffff" font-size="35" font-weight="700">When the verdict contradicts the quotation</text>
+<text x="40" y="126" fill="#e0eee8" font-size="19">120 Red Hat cases · 90 source groups · 1,920 responses</text>
+<text x="40" y="206" fill="#183732" font-size="17" font-weight="700">Model and prompt condition</text>
+<text x="480" y="206" fill="#183732" font-size="17" font-weight="700">Change in contradiction rate (percentage points)</text>
+<line x1="480" x2="480" y1="228" y2="502" stroke="#d9e1dc" stroke-width="1"/><text x="480" y="527" fill="#405451" font-size="15" text-anchor="middle">-40</text>
+<line x1="580" x2="580" y1="228" y2="502" stroke="#d9e1dc" stroke-width="1"/><text x="580" y="527" fill="#405451" font-size="15" text-anchor="middle">-20</text>
+<line x1="680" x2="680" y1="228" y2="502" stroke="#839491" stroke-width="2"/><text x="680" y="527" fill="#405451" font-size="15" text-anchor="middle">0</text>
+<line x1="780" x2="780" y1="228" y2="502" stroke="#d9e1dc" stroke-width="1"/><text x="780" y="527" fill="#405451" font-size="15" text-anchor="middle">20</text>
+<line x1="880" x2="880" y1="228" y2="502" stroke="#d9e1dc" stroke-width="1"/><text x="880" y="527" fill="#405451" font-size="15" text-anchor="middle">40</text>
+<line x1="980" x2="980" y1="228" y2="502" stroke="#d9e1dc" stroke-width="1"/><text x="980" y="527" fill="#405451" font-size="15" text-anchor="middle">60</text>
+<text x="40" y="256" fill="#132f2b" font-size="18" font-weight="700">Qwen · original prose and order</text>
+<text x="40" y="279" fill="#485d59" font-size="15">Instruction effect</text>
+<line x1="830.5" x2="923.5" y1="256" y2="256" stroke="#267a69" stroke-width="4" stroke-linecap="round"/>
+<circle cx="876" cy="256" r="7.5" fill="#267a69" stroke="#f7f7f1" stroke-width="2"/>
+<text x="935.5" y="261" fill="#267a69" font-size="16" font-weight="700">+39.2</text>
+<text x="40" y="328" fill="#132f2b" font-size="18" font-weight="700">Qwen · reversed answer labels</text>
+<text x="40" y="351" fill="#485d59" font-size="15">Change in instruction effect</text>
+<line x1="486" x2="563.5" y1="328" y2="328" stroke="#9e522e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="526" cy="328" r="7.5" fill="#9e522e" stroke="#f7f7f1" stroke-width="2"/>
+<text x="575.5" y="333" fill="#9e522e" font-size="16" font-weight="700">−30.8</text>
+<text x="40" y="400" fill="#132f2b" font-size="18" font-weight="700">Qwen · structured records</text>
+<text x="40" y="423" fill="#485d59" font-size="15">Instruction effect, averaged over orders</text>
+<line x1="717" x2="757" y1="400" y2="400" stroke="#267a69" stroke-width="4" stroke-linecap="round"/>
+<circle cx="736" cy="400" r="7.5" fill="#267a69" stroke="#f7f7f1" stroke-width="2"/>
+<text x="769" y="405" fill="#267a69" font-size="16" font-weight="700">+11.2</text>
+<text x="40" y="472" fill="#132f2b" font-size="18" font-weight="700">Phi · original prose and order</text>
+<text x="40" y="495" fill="#485d59" font-size="15">Instruction effect</text>
+<line x1="680" x2="680" y1="472" y2="472" stroke="#556587" stroke-width="4" stroke-linecap="round"/>
+<circle cx="680" cy="472" r="7.5" fill="#556587" stroke="#f7f7f1" stroke-width="2"/>
+<text x="692" y="477" fill="#556587" font-size="16" font-weight="700">0.0</text>
+<text x="40" y="554" fill="#405451" font-size="15">Dots show paired estimates. Lines show 95% source-group bootstrap intervals.</text>
+</g>
+</svg>
