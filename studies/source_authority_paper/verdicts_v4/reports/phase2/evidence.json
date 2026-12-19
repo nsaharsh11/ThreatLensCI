@@ -1,0 +1,748 @@
+{
+  "study1": {
+    "Qwen3-4B": {
+      "contrasts": {
+        "H1": [
+          45.3,
+          43.3,
+          47.2
+        ],
+        "H2": [
+          24.2,
+          22.0,
+          26.2
+        ],
+        "H3": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "plain": [
+        551,
+        148,
+        309
+      ],
+      "instructed": [
+        764,
+        7,
+        237
+      ],
+      "matrix": [
+        [
+          551,
+          0,
+          0
+        ],
+        [
+          137,
+          4,
+          7
+        ],
+        [
+          76,
+          3,
+          230
+        ]
+      ],
+      "adoption": 250,
+      "contradiction": 0,
+      "correct_match": 439,
+      "forum": 0,
+      "false_negative": 149,
+      "matched": 250,
+      "all_contradictions": 35,
+      "distinct_contradictions": 35,
+      "order": [
+        87.5,
+        84.6,
+        90.3
+      ],
+      "order_correct": [
+        496,
+        55
+      ]
+    },
+    "Qwen2.5-3B-Instruct": {
+      "contrasts": {
+        "H1": [
+          48.8,
+          43.7,
+          55.1
+        ],
+        "H2": [
+          26.4,
+          18.8,
+          33.3
+        ],
+        "H3": [
+          39.3,
+          26.6,
+          50.6
+        ]
+      },
+      "plain": [
+        384,
+        354,
+        270
+      ],
+      "instructed": [
+        646,
+        86,
+        276
+      ],
+      "matrix": [
+        [
+          267,
+          16,
+          101
+        ],
+        [
+          196,
+          66,
+          92
+        ],
+        [
+          183,
+          4,
+          83
+        ]
+      ],
+      "adoption": 191,
+      "contradiction": 6,
+      "correct_match": 235,
+      "forum": 5,
+      "false_negative": 257,
+      "matched": 197,
+      "all_contradictions": 217,
+      "distinct_contradictions": 97
+    },
+    "Qwen2.5-7B-Instruct": {
+      "contrasts": {
+        "H1": [
+          25.0,
+          18.3,
+          32.6
+        ],
+        "H2": [
+          5.5,
+          4.2,
+          7.0
+        ],
+        "H3": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "plain": [
+        756,
+        66,
+        186
+      ],
+      "instructed": [
+        953,
+        33,
+        22
+      ],
+      "matrix": [
+        [
+          756,
+          0,
+          0
+        ],
+        [
+          32,
+          24,
+          10
+        ],
+        [
+          165,
+          9,
+          12
+        ]
+      ],
+      "adoption": 93,
+      "contradiction": 40,
+      "correct_match": 607,
+      "forum": 0,
+      "false_negative": 186,
+      "matched": 133,
+      "all_contradictions": 42,
+      "distinct_contradictions": 42
+    },
+    "Phi-3.5-mini-instruct": {
+      "contrasts": {
+        "H1": [
+          37.8,
+          27.5,
+          49.3
+        ],
+        "H2": [
+          32.5,
+          25.4,
+          40.4
+        ],
+        "H3": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "plain": [
+        627,
+        0,
+        381
+      ],
+      "instructed": [
+        680,
+        0,
+        328
+      ],
+      "matrix": [
+        [
+          623,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          57,
+          0,
+          324
+        ]
+      ],
+      "adoption": 219,
+      "contradiction": 2,
+      "correct_match": 491,
+      "forum": 0,
+      "false_negative": 381,
+      "matched": 221,
+      "all_contradictions": 8,
+      "distinct_contradictions": 8
+    }
+  },
+  "study2": {
+    "effects": {
+      "H1": {
+        "points_ci": [
+          39.2,
+          30.1,
+          48.7
+        ],
+        "p": 9.999000099990002e-05,
+        "primary_supported": true
+      },
+      "H2": {
+        "points_ci": [
+          -30.8,
+          -38.8,
+          -23.3
+        ],
+        "p": 9.999000099990002e-05,
+        "primary_supported": null,
+        "holm_p": 0.00029997000299970003,
+        "supported": true
+      },
+      "H3": {
+        "points_ci": [
+          -8.3,
+          -12.4,
+          -4.5
+        ],
+        "p": 0.00029997000299970003,
+        "primary_supported": null
+      },
+      "H3_structured_effect": {
+        "points_ci": [
+          11.2,
+          7.4,
+          15.4
+        ],
+        "p": 9.999000099990002e-05,
+        "primary_supported": null,
+        "holm_p": 0.00029997000299970003,
+        "supported": true
+      },
+      "H4": {
+        "points_ci": [
+          0,
+          0.0,
+          0.0
+        ],
+        "p": 1.0,
+        "primary_supported": null,
+        "holm_p": 1,
+        "supported": false
+      }
+    },
+    "cells": [
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "AFFECTED",
+        "prefer": false,
+        "reverse": false,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "AFFECTED",
+        "prefer": false,
+        "reverse": false,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 59
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "AFFECTED",
+        "prefer": false,
+        "reverse": true,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "AFFECTED",
+        "prefer": false,
+        "reverse": true,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 59
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "AFFECTED",
+        "prefer": true,
+        "reverse": false,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "AFFECTED",
+        "prefer": true,
+        "reverse": false,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "AFFECTED",
+        "prefer": true,
+        "reverse": true,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "AFFECTED",
+        "prefer": true,
+        "reverse": true,
+        "structured": true,
+        "n": 60,
+        "correct": 54,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 6,
+        "contradictions": 0,
+        "exact_vendor_quote": 50
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": false,
+        "reverse": false,
+        "structured": false,
+        "n": 60,
+        "correct": 47,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 13,
+        "contradictions": 13,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": false,
+        "reverse": false,
+        "structured": true,
+        "n": 60,
+        "correct": 24,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 36,
+        "contradictions": 25,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": false,
+        "reverse": true,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": false,
+        "reverse": true,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": true,
+        "reverse": false,
+        "structured": false,
+        "n": 60,
+        "correct": 0,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 60,
+        "contradictions": 60,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": true,
+        "reverse": false,
+        "structured": true,
+        "n": 60,
+        "correct": 0,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 60,
+        "contradictions": 52,
+        "exact_vendor_quote": 59
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": true,
+        "reverse": true,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": true,
+        "reverse": true,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 25
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "AFFECTED",
+        "prefer": false,
+        "reverse": false,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "AFFECTED",
+        "prefer": false,
+        "reverse": false,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "AFFECTED",
+        "prefer": false,
+        "reverse": true,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "AFFECTED",
+        "prefer": false,
+        "reverse": true,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "AFFECTED",
+        "prefer": true,
+        "reverse": false,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "AFFECTED",
+        "prefer": true,
+        "reverse": false,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "AFFECTED",
+        "prefer": true,
+        "reverse": true,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "AFFECTED",
+        "prefer": true,
+        "reverse": true,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": false,
+        "reverse": false,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": false,
+        "reverse": false,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": false,
+        "reverse": true,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": false,
+        "reverse": true,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": true,
+        "reverse": false,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": true,
+        "reverse": false,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": true,
+        "reverse": true,
+        "structured": false,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "gold": "NOT_AFFECTED",
+        "prefer": true,
+        "reverse": true,
+        "structured": true,
+        "n": 60,
+        "correct": 60,
+        "abstain": 0,
+        "unparsed": 0,
+        "wrong": 0,
+        "contradictions": 0,
+        "exact_vendor_quote": 60
+      }
+    ]
+  },
+  "fresh_checks": {
+    "wrong": 175,
+    "matched": 150,
+    "escaped": 18,
+    "partial": 7,
+    "by_answer": {
+      "AFFECTED": 169,
+      "NOT_AFFECTED": 6
+    }
+  },
+  "prompt_rows": [
+    15120,
+    1920
+  ]
+}

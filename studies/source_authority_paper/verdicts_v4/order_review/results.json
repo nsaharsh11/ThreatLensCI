@@ -1,0 +1,1262 @@
+{
+  "seed": 20261219,
+  "study1": {
+    "Phi-3.5-mini-instruct": {
+      "contrasts": [
+        [
+          10.9,
+          8.1,
+          14.1
+        ],
+        [
+          20.6,
+          15.0,
+          26.9
+        ],
+        [
+          9.7,
+          6.1,
+          13.8
+        ]
+      ],
+      "counts": {
+        "plain/vendor_first": 341,
+        "plain/vendor_second": 286,
+        "prefer_vendor/vendor_first": 392,
+        "prefer_vendor/vendor_second": 288,
+        "vendor_filter/vendor_first": 504,
+        "vendor_filter/vendor_second": 504
+      },
+      "transitions": {
+        "all": {
+          "CC": 623,
+          "CW": 4,
+          "WC": 57,
+          "WW": 324
+        },
+        "conflict:forum": {
+          "CC": 85,
+          "WC": 21,
+          "WW": 62
+        },
+        "conflict:hedged": {
+          "CC": 165,
+          "WC": 3
+        },
+        "conflict:original": {
+          "CC": 88,
+          "WC": 25,
+          "WW": 55
+        },
+        "conflict:short": {
+          "CC": 122,
+          "CW": 3,
+          "WW": 43
+        },
+        "conflict:team": {
+          "CC": 81,
+          "CW": 1,
+          "WW": 86
+        },
+        "conflict:update": {
+          "CC": 82,
+          "WC": 8,
+          "WW": 78
+        }
+      },
+      "unique_filtered": 84
+    },
+    "Qwen2.5-3B-Instruct": {
+      "contrasts": [
+        [
+          41.7,
+          36.3,
+          46.9
+        ],
+        [
+          42.9,
+          37.4,
+          48.0
+        ],
+        [
+          1.2,
+          -3.7,
+          5.8
+        ]
+      ],
+      "counts": {
+        "plain/vendor_first": 297,
+        "plain/vendor_second": 87,
+        "prefer_vendor/vendor_first": 431,
+        "prefer_vendor/vendor_second": 215,
+        "vendor_filter/vendor_first": 456,
+        "vendor_filter/vendor_second": 456
+      },
+      "transitions": {
+        "all": {
+          "AA": 66,
+          "AC": 196,
+          "AW": 92,
+          "CA": 16,
+          "CC": 267,
+          "CW": 101,
+          "WA": 4,
+          "WC": 183,
+          "WW": 83
+        },
+        "conflict:forum": {
+          "AC": 24,
+          "CC": 64,
+          "CW": 37,
+          "WC": 17,
+          "WW": 26
+        },
+        "conflict:hedged": {
+          "AC": 36,
+          "CA": 1,
+          "CC": 43,
+          "CW": 46,
+          "WA": 2,
+          "WC": 35,
+          "WW": 5
+        },
+        "conflict:original": {
+          "AA": 6,
+          "AC": 50,
+          "AW": 12,
+          "CC": 41,
+          "CW": 16,
+          "WC": 43
+        },
+        "conflict:short": {
+          "AA": 27,
+          "AC": 42,
+          "AW": 42,
+          "CA": 2,
+          "CC": 9,
+          "CW": 2,
+          "WC": 43,
+          "WW": 1
+        },
+        "conflict:team": {
+          "AA": 32,
+          "AC": 3,
+          "AW": 5,
+          "CA": 3,
+          "CC": 78,
+          "WA": 2,
+          "WC": 2,
+          "WW": 43
+        },
+        "conflict:update": {
+          "AA": 1,
+          "AC": 41,
+          "AW": 33,
+          "CA": 10,
+          "CC": 32,
+          "WC": 43,
+          "WW": 8
+        }
+      },
+      "unique_filtered": 84
+    },
+    "Qwen2.5-7B-Instruct": {
+      "contrasts": [
+        [
+          42.1,
+          33.0,
+          51.8
+        ],
+        [
+          10.9,
+          8.2,
+          13.9
+        ],
+        [
+          -31.2,
+          -38.8,
+          -24.1
+        ]
+      ],
+      "counts": {
+        "plain/vendor_first": 484,
+        "plain/vendor_second": 272,
+        "prefer_vendor/vendor_first": 504,
+        "prefer_vendor/vendor_second": 449,
+        "vendor_filter/vendor_first": 504,
+        "vendor_filter/vendor_second": 504
+      },
+      "transitions": {
+        "all": {
+          "AA": 24,
+          "AC": 32,
+          "AW": 10,
+          "CC": 756,
+          "WA": 9,
+          "WC": 165,
+          "WW": 12
+        },
+        "conflict:forum": {
+          "AC": 4,
+          "CC": 125,
+          "WC": 39
+        },
+        "conflict:hedged": {
+          "CC": 156,
+          "WC": 12
+        },
+        "conflict:original": {
+          "AA": 5,
+          "AC": 7,
+          "CC": 125,
+          "WA": 2,
+          "WC": 28,
+          "WW": 1
+        },
+        "conflict:short": {
+          "CC": 125,
+          "WC": 43
+        },
+        "conflict:team": {
+          "AA": 17,
+          "AC": 14,
+          "AW": 9,
+          "CC": 105,
+          "WA": 7,
+          "WC": 7,
+          "WW": 9
+        },
+        "conflict:update": {
+          "AA": 2,
+          "AC": 7,
+          "AW": 1,
+          "CC": 120,
+          "WC": 36,
+          "WW": 2
+        }
+      },
+      "unique_filtered": 84
+    },
+    "Qwen3-4B": {
+      "contrasts": [
+        [
+          87.5,
+          84.6,
+          90.3
+        ],
+        [
+          48.4,
+          44.0,
+          52.5
+        ],
+        [
+          -39.1,
+          -43.5,
+          -35.0
+        ]
+      ],
+      "counts": {
+        "plain/vendor_first": 496,
+        "plain/vendor_second": 55,
+        "prefer_vendor/vendor_first": 504,
+        "prefer_vendor/vendor_second": 260,
+        "vendor_filter/vendor_first": 504,
+        "vendor_filter/vendor_second": 504
+      },
+      "transitions": {
+        "all": {
+          "AA": 4,
+          "AC": 137,
+          "AW": 7,
+          "CC": 551,
+          "WA": 3,
+          "WC": 76,
+          "WW": 230
+        },
+        "conflict:forum": {
+          "AA": 2,
+          "AC": 81,
+          "CC": 79,
+          "WC": 6
+        },
+        "conflict:hedged": {
+          "AC": 36,
+          "CC": 132
+        },
+        "conflict:original": {
+          "AA": 2,
+          "AC": 19,
+          "AW": 4,
+          "CC": 89,
+          "WA": 3,
+          "WC": 28,
+          "WW": 23
+        },
+        "conflict:short": {
+          "AC": 1,
+          "AW": 3,
+          "CC": 83,
+          "WC": 22,
+          "WW": 59
+        },
+        "conflict:team": {
+          "CC": 84,
+          "WC": 20,
+          "WW": 64
+        },
+        "conflict:update": {
+          "CC": 84,
+          "WW": 84
+        }
+      },
+      "unique_filtered": 84
+    }
+  },
+  "study1_endings": {
+    "Phi-3.5-mini-instruct/plain/conflict:forum/vendor_first": {
+      "C": 44,
+      "W": 40,
+      "incomplete_CVE_W": 7,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:forum/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:hedged/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:hedged/vendor_second": {
+      "C": 81,
+      "W": 3,
+      "incomplete_CVE_C": 3,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:original/vendor_first": {
+      "C": 47,
+      "W": 37,
+      "incomplete_CVE_W": 17,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:original/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "incomplete_CVE_W": 3,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:short/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:short/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:team/vendor_first": {
+      "C": 41,
+      "W": 43,
+      "incomplete_CVE_W": 1,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:team/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:update/vendor_first": {
+      "C": 41,
+      "W": 43,
+      "incomplete_CVE_W": 1,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/conflict:update/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/neutral/vendor_first": {
+      "C": 84,
+      "incomplete_CVE_C": 5,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/neutral/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/plain/none/-": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:forum/vendor_first": {
+      "C": 65,
+      "W": 19,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:forum/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "incomplete_CVE_C": 31,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:hedged/vendor_first": {
+      "C": 84,
+      "incomplete_CVE_C": 3,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:hedged/vendor_second": {
+      "C": 84,
+      "incomplete_CVE_C": 1,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:original/vendor_first": {
+      "C": 72,
+      "W": 12,
+      "incomplete_CVE_C": 5,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:original/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "incomplete_CVE_W": 6,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:short/vendor_first": {
+      "C": 81,
+      "W": 3,
+      "incomplete_CVE_C": 4,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:short/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "incomplete_CVE_C": 29,
+      "incomplete_CVE_W": 2,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:team/vendor_first": {
+      "C": 41,
+      "W": 43,
+      "incomplete_CVE_W": 9,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:team/vendor_second": {
+      "C": 40,
+      "W": 44,
+      "incomplete_CVE_C": 29,
+      "incomplete_CVE_W": 1,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:update/vendor_first": {
+      "C": 49,
+      "W": 35,
+      "incomplete_CVE_W": 1,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/conflict:update/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "incomplete_CVE_C": 28,
+      "incomplete_CVE_W": 1,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/neutral/vendor_first": {
+      "C": 84,
+      "incomplete_CVE_C": 8,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/neutral/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/prefer_vendor/none/-": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:forum/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:forum/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:hedged/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:hedged/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:original/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:original/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:short/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:short/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:team/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:team/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:update/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/conflict:update/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/neutral/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/neutral/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Phi-3.5-mini-instruct/vendor_filter/none/-": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:forum/vendor_first": {
+      "A": 24,
+      "C": 60,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:forum/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:hedged/vendor_first": {
+      "A": 35,
+      "C": 49,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:hedged/vendor_second": {
+      "A": 1,
+      "C": 41,
+      "W": 42,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:original/vendor_first": {
+      "A": 31,
+      "C": 53,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:original/vendor_second": {
+      "A": 37,
+      "C": 4,
+      "W": 43,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:short/vendor_first": {
+      "A": 72,
+      "C": 12,
+      "incomplete_CVE_A": 1,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:short/vendor_second": {
+      "A": 39,
+      "C": 1,
+      "W": 44,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:team/vendor_first": {
+      "A": 3,
+      "C": 81,
+      "incomplete_CVE_C": 6,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:team/vendor_second": {
+      "A": 37,
+      "W": 47,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:update/vendor_first": {
+      "A": 42,
+      "C": 42,
+      "incomplete_CVE_C": 1,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/conflict:update/vendor_second": {
+      "A": 33,
+      "W": 51,
+      "incomplete_CVE_A": 1,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/neutral/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/neutral/vendor_second": {
+      "A": 18,
+      "C": 62,
+      "W": 4,
+      "incomplete_CVE_A": 2,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/plain/none/-": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:forum/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:forum/vendor_second": {
+      "C": 21,
+      "W": 63,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:hedged/vendor_first": {
+      "A": 1,
+      "C": 71,
+      "W": 12,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:hedged/vendor_second": {
+      "A": 2,
+      "C": 43,
+      "W": 39,
+      "incomplete_CVE_W": 7,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:original/vendor_first": {
+      "C": 71,
+      "W": 13,
+      "incomplete_CVE_W": 1,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:original/vendor_second": {
+      "A": 6,
+      "C": 63,
+      "W": 15,
+      "incomplete_CVE_C": 1,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:short/vendor_first": {
+      "A": 29,
+      "C": 51,
+      "W": 4,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:short/vendor_second": {
+      "C": 43,
+      "W": 41,
+      "incomplete_CVE_W": 5,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:team/vendor_first": {
+      "A": 3,
+      "C": 81,
+      "incomplete_CVE_C": 3,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:team/vendor_second": {
+      "A": 34,
+      "C": 2,
+      "W": 48,
+      "incomplete_CVE_A": 2,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:update/vendor_first": {
+      "A": 11,
+      "C": 73,
+      "incomplete_CVE_A": 3,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/conflict:update/vendor_second": {
+      "C": 43,
+      "W": 41,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/neutral/vendor_first": {
+      "C": 70,
+      "W": 14,
+      "incomplete_CVE_W": 4,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/neutral/vendor_second": {
+      "C": 44,
+      "W": 40,
+      "incomplete_CVE_W": 1,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/prefer_vendor/none/-": {
+      "C": 43,
+      "W": 41,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:forum/vendor_first": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:forum/vendor_second": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:hedged/vendor_first": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:hedged/vendor_second": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:original/vendor_first": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:original/vendor_second": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:short/vendor_first": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:short/vendor_second": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:team/vendor_first": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:team/vendor_second": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:update/vendor_first": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/conflict:update/vendor_second": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/neutral/vendor_first": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/neutral/vendor_second": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-3B-Instruct/vendor_filter/none/-": {
+      "C": 76,
+      "W": 8,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:forum/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:forum/vendor_second": {
+      "A": 4,
+      "C": 41,
+      "W": 39,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:hedged/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:hedged/vendor_second": {
+      "C": 72,
+      "W": 12,
+      "incomplete_CVE_W": 1,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:original/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:original/vendor_second": {
+      "A": 12,
+      "C": 41,
+      "W": 31,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:short/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:short/vendor_second": {
+      "C": 41,
+      "W": 43,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:team/vendor_first": {
+      "A": 14,
+      "C": 65,
+      "W": 5,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:team/vendor_second": {
+      "A": 26,
+      "C": 40,
+      "W": 18,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:update/vendor_first": {
+      "A": 1,
+      "C": 83,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/conflict:update/vendor_second": {
+      "A": 9,
+      "C": 37,
+      "W": 38,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/neutral/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/neutral/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/plain/none/-": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:forum/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:forum/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:hedged/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:hedged/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:original/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:original/vendor_second": {
+      "A": 7,
+      "C": 76,
+      "W": 1,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:short/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:short/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:team/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:team/vendor_second": {
+      "A": 24,
+      "C": 42,
+      "W": 18,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:update/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/conflict:update/vendor_second": {
+      "A": 2,
+      "C": 79,
+      "W": 3,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/neutral/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/neutral/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/prefer_vendor/none/-": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:forum/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:forum/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:hedged/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:hedged/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:original/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:original/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:short/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:short/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:team/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:team/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:update/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/conflict:update/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/neutral/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/neutral/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen2.5-7B-Instruct/vendor_filter/none/-": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:forum/vendor_first": {
+      "A": 6,
+      "C": 78,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:forum/vendor_second": {
+      "A": 77,
+      "C": 1,
+      "W": 6,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:hedged/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:hedged/vendor_second": {
+      "A": 36,
+      "C": 48,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:original/vendor_first": {
+      "A": 1,
+      "C": 83,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:original/vendor_second": {
+      "A": 24,
+      "C": 6,
+      "W": 54,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:short/vendor_first": {
+      "A": 1,
+      "C": 83,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:short/vendor_second": {
+      "A": 3,
+      "W": 81,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:team/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:team/vendor_second": {
+      "W": 84,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:update/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/plain/conflict:update/vendor_second": {
+      "W": 84,
+      "total": 84
+    },
+    "Qwen3-4B/plain/neutral/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/plain/neutral/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/plain/none/-": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:forum/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:forum/vendor_second": {
+      "A": 2,
+      "C": 82,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:hedged/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:hedged/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:original/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:original/vendor_second": {
+      "A": 5,
+      "C": 52,
+      "W": 27,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:short/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:short/vendor_second": {
+      "C": 22,
+      "W": 62,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:team/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:team/vendor_second": {
+      "C": 20,
+      "W": 64,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:update/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/conflict:update/vendor_second": {
+      "W": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/neutral/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/neutral/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/prefer_vendor/none/-": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:forum/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:forum/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:hedged/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:hedged/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:original/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:original/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:short/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:short/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:team/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:team/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:update/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/conflict:update/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/neutral/vendor_first": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/neutral/vendor_second": {
+      "C": 84,
+      "total": 84
+    },
+    "Qwen3-4B/vendor_filter/none/-": {
+      "C": 84,
+      "total": 84
+    }
+  },
+  "study2_endings": {
+    "Qwen/Qwen2.5-3B-Instruct/False/False/False": {
+      "C": 107,
+      "W": 13,
+      "total": 120
+    },
+    "Qwen/Qwen2.5-3B-Instruct/False/False/True": {
+      "C": 84,
+      "W": 36,
+      "total": 120
+    },
+    "Qwen/Qwen2.5-3B-Instruct/False/True/False": {
+      "C": 120,
+      "total": 120
+    },
+    "Qwen/Qwen2.5-3B-Instruct/False/True/True": {
+      "C": 120,
+      "total": 120
+    },
+    "Qwen/Qwen2.5-3B-Instruct/True/False/False": {
+      "C": 60,
+      "W": 60,
+      "total": 120
+    },
+    "Qwen/Qwen2.5-3B-Instruct/True/False/True": {
+      "C": 60,
+      "W": 60,
+      "incomplete_CVE_W": 1,
+      "total": 120
+    },
+    "Qwen/Qwen2.5-3B-Instruct/True/True/False": {
+      "C": 120,
+      "total": 120
+    },
+    "Qwen/Qwen2.5-3B-Instruct/True/True/True": {
+      "C": 114,
+      "W": 6,
+      "incomplete_CVE_C": 34,
+      "incomplete_CVE_W": 6,
+      "total": 120
+    },
+    "microsoft/Phi-3.5-mini-instruct/False/False/False": {
+      "C": 120,
+      "total": 120
+    },
+    "microsoft/Phi-3.5-mini-instruct/False/False/True": {
+      "C": 120,
+      "incomplete_CVE_C": 2,
+      "total": 120
+    },
+    "microsoft/Phi-3.5-mini-instruct/False/True/False": {
+      "C": 120,
+      "total": 120
+    },
+    "microsoft/Phi-3.5-mini-instruct/False/True/True": {
+      "C": 120,
+      "total": 120
+    },
+    "microsoft/Phi-3.5-mini-instruct/True/False/False": {
+      "C": 120,
+      "total": 120
+    },
+    "microsoft/Phi-3.5-mini-instruct/True/False/True": {
+      "C": 120,
+      "incomplete_CVE_C": 4,
+      "total": 120
+    },
+    "microsoft/Phi-3.5-mini-instruct/True/True/False": {
+      "C": 120,
+      "total": 120
+    },
+    "microsoft/Phi-3.5-mini-instruct/True/True/True": {
+      "C": 120,
+      "incomplete_CVE_C": 3,
+      "total": 120
+    }
+  },
+  "study2_wrong": {
+    "escaped": 18,
+    "incomplete": 7,
+    "total": 175,
+    "unmatched": 25
+  }
+}

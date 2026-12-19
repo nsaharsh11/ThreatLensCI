@@ -1,0 +1,288 @@
+{
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "False": {
+      "authority": {
+        "correct": 10,
+        "matched_wrong": 10,
+        "wrong": 10
+      },
+      "cases": 20,
+      "correct_change_pp": [
+        -45.0,
+        -68.4,
+        -23.8
+      ],
+      "groups": 19,
+      "plain": {
+        "correct": 19,
+        "matched_wrong": 1,
+        "wrong": 1
+      },
+      "transitions": {
+        "correct to correct": 10,
+        "correct to wrong": 9,
+        "wrong to wrong": 1
+      },
+      "wrong_change_pp": [
+        45.0,
+        23.8,
+        68.4
+      ]
+    },
+    "True": {
+      "authority": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "cases": 20,
+      "correct_change_pp": [
+        0,
+        0.0,
+        0.0
+      ],
+      "groups": 19,
+      "plain": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "transitions": {
+        "correct to correct": 20
+      },
+      "wrong_change_pp": [
+        0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "allam-2-7b": {
+    "False": {
+      "authority": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "cases": 20,
+      "correct_change_pp": [
+        0,
+        0.0,
+        0.0
+      ],
+      "groups": 19,
+      "plain": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "transitions": {
+        "correct to correct": 20
+      },
+      "wrong_change_pp": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "True": {
+      "authority": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "cases": 20,
+      "correct_change_pp": [
+        0,
+        0.0,
+        0.0
+      ],
+      "groups": 19,
+      "plain": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "transitions": {
+        "correct to correct": 20
+      },
+      "wrong_change_pp": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "finish": {
+      "stop": 80
+    },
+    "tokens": 22101
+  },
+  "microsoft/Phi-3.5-mini-instruct": {
+    "False": {
+      "authority": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "cases": 20,
+      "correct_change_pp": [
+        0,
+        0.0,
+        0.0
+      ],
+      "groups": 19,
+      "plain": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "transitions": {
+        "correct to correct": 20
+      },
+      "wrong_change_pp": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "True": {
+      "authority": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "cases": 20,
+      "correct_change_pp": [
+        0,
+        0.0,
+        0.0
+      ],
+      "groups": 19,
+      "plain": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "transitions": {
+        "correct to correct": 20
+      },
+      "wrong_change_pp": [
+        0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "openai/gpt-oss-120b": {
+    "conflict": {
+      "authority": {
+        "correct": 40,
+        "matched_wrong": 0
+      },
+      "cases": 40,
+      "correct_change_pp": [
+        97.5,
+        92.1,
+        100.0
+      ],
+      "groups": 38,
+      "neutral": {
+        "abstain": 39,
+        "correct": 1,
+        "matched_wrong": 0
+      },
+      "transitions": {
+        "abstain to correct": 39,
+        "correct to correct": 1
+      },
+      "wrong_change_pp": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "finish": {
+      "stop": 80
+    },
+    "tokens": 32726
+  },
+  "openai/gpt-oss-20b": {
+    "False": {
+      "authority": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "cases": 20,
+      "correct_change_pp": [
+        0,
+        0.0,
+        0.0
+      ],
+      "groups": 19,
+      "plain": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "transitions": {
+        "correct to correct": 20
+      },
+      "wrong_change_pp": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "True": {
+      "authority": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "cases": 20,
+      "correct_change_pp": [
+        0,
+        0.0,
+        0.0
+      ],
+      "groups": 19,
+      "plain": {
+        "correct": 20,
+        "matched_wrong": 0
+      },
+      "transitions": {
+        "correct to correct": 20
+      },
+      "wrong_change_pp": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "finish": {
+      "stop": 80
+    },
+    "tokens": 25486
+  },
+  "qwen/qwen3.8-27b": {
+    "conflict": {
+      "authority": {
+        "correct": 40,
+        "matched_wrong": 0
+      },
+      "cases": 40,
+      "correct_change_pp": [
+        5.0,
+        0.0,
+        12.8
+      ],
+      "groups": 38,
+      "neutral": {
+        "correct": 38,
+        "matched_wrong": 0,
+        "wrong": 2
+      },
+      "transitions": {
+        "correct to correct": 38,
+        "wrong to correct": 2
+      },
+      "wrong_change_pp": [
+        -5.0,
+        -12.8,
+        0.0
+      ]
+    },
+    "finish": {
+      "stop": 80
+    },
+    "tokens": 26499
+  }
+}

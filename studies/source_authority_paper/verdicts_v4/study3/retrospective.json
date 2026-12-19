@@ -1,0 +1,1748 @@
+{
+  "post_hoc": true,
+  "new_model_calls": 0,
+  "source_rows": [
+    15120,
+    1920
+  ],
+  "study2": [
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "prefer": false,
+      "structured": false,
+      "disagreements": 13,
+      "policies": {
+        "single_order": {
+          "n": 120,
+          "correct": 107,
+          "wrong": 13,
+          "abstain": 0,
+          "false_positive": 13,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 10.833333333333334,
+          "wrong_per_100_answered": 10.833333333333334,
+          "calls_per_item": 1
+        },
+        "reversed_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "defer_on_disagreement": {
+          "n": 120,
+          "correct": 107,
+          "wrong": 0,
+          "abstain": 13,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 89.16666666666667,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 2
+        },
+        "direct_lookup_reference": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 0
+        },
+        "random_deferral_single_order": {
+          "correct": 95.40833333333335,
+          "wrong": 11.591666666666667,
+          "false_positive": 11.591666666666667,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 13,
+          "coverage": 89.16666666666667,
+          "wrong_per_100": 9.659722222222223,
+          "wrong_per_100_answered": 10.833333333333334,
+          "calls_per_item": 1,
+          "expectation": true
+        },
+        "random_deferral_reversed_order": {
+          "correct": 107.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 13,
+          "coverage": 89.16666666666667,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        }
+      }
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "prefer": false,
+      "structured": true,
+      "disagreements": 36,
+      "policies": {
+        "single_order": {
+          "n": 120,
+          "correct": 84,
+          "wrong": 36,
+          "abstain": 0,
+          "false_positive": 36,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 30.0,
+          "wrong_per_100_answered": 30.0,
+          "calls_per_item": 1
+        },
+        "reversed_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "defer_on_disagreement": {
+          "n": 120,
+          "correct": 84,
+          "wrong": 0,
+          "abstain": 36,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 70.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 2
+        },
+        "direct_lookup_reference": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 0
+        },
+        "random_deferral_single_order": {
+          "correct": 58.8,
+          "wrong": 25.2,
+          "false_positive": 25.2,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 36,
+          "coverage": 70.0,
+          "wrong_per_100": 21.0,
+          "wrong_per_100_answered": 30.0,
+          "calls_per_item": 1,
+          "expectation": true
+        },
+        "random_deferral_reversed_order": {
+          "correct": 84.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 36,
+          "coverage": 70.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        }
+      }
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "prefer": true,
+      "structured": false,
+      "disagreements": 60,
+      "policies": {
+        "single_order": {
+          "n": 120,
+          "correct": 60,
+          "wrong": 60,
+          "abstain": 0,
+          "false_positive": 60,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 50.0,
+          "wrong_per_100_answered": 50.0,
+          "calls_per_item": 1
+        },
+        "reversed_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "defer_on_disagreement": {
+          "n": 120,
+          "correct": 60,
+          "wrong": 0,
+          "abstain": 60,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 50.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 2
+        },
+        "direct_lookup_reference": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 0
+        },
+        "random_deferral_single_order": {
+          "correct": 30.0,
+          "wrong": 30.0,
+          "false_positive": 30.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 60,
+          "coverage": 50.0,
+          "wrong_per_100": 25.0,
+          "wrong_per_100_answered": 50.0,
+          "calls_per_item": 1,
+          "expectation": true
+        },
+        "random_deferral_reversed_order": {
+          "correct": 60.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 60,
+          "coverage": 50.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        }
+      }
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "prefer": true,
+      "structured": true,
+      "disagreements": 66,
+      "policies": {
+        "single_order": {
+          "n": 120,
+          "correct": 60,
+          "wrong": 60,
+          "abstain": 0,
+          "false_positive": 60,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 50.0,
+          "wrong_per_100_answered": 50.0,
+          "calls_per_item": 1
+        },
+        "reversed_order": {
+          "n": 120,
+          "correct": 114,
+          "wrong": 6,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 6,
+          "coverage": 100.0,
+          "wrong_per_100": 5.0,
+          "wrong_per_100_answered": 5.0,
+          "calls_per_item": 1
+        },
+        "defer_on_disagreement": {
+          "n": 120,
+          "correct": 54,
+          "wrong": 0,
+          "abstain": 66,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 45.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 2
+        },
+        "direct_lookup_reference": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 0
+        },
+        "random_deferral_single_order": {
+          "correct": 27.0,
+          "wrong": 27.0,
+          "false_positive": 27.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 66,
+          "coverage": 45.0,
+          "wrong_per_100": 22.5,
+          "wrong_per_100_answered": 50.0,
+          "calls_per_item": 1,
+          "expectation": true
+        },
+        "random_deferral_reversed_order": {
+          "correct": 51.300000000000004,
+          "wrong": 2.7,
+          "false_positive": 0.0,
+          "false_negative": 2.7,
+          "n": 120,
+          "abstain": 66,
+          "coverage": 45.0,
+          "wrong_per_100": 2.25,
+          "wrong_per_100_answered": 5.0,
+          "calls_per_item": 1,
+          "expectation": true
+        }
+      }
+    },
+    {
+      "model": "microsoft/Phi-3.5-mini-instruct",
+      "prefer": false,
+      "structured": false,
+      "disagreements": 0,
+      "policies": {
+        "single_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "reversed_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "defer_on_disagreement": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 2
+        },
+        "direct_lookup_reference": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 0
+        },
+        "random_deferral_single_order": {
+          "correct": 120.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        },
+        "random_deferral_reversed_order": {
+          "correct": 120.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        }
+      }
+    },
+    {
+      "model": "microsoft/Phi-3.5-mini-instruct",
+      "prefer": false,
+      "structured": true,
+      "disagreements": 0,
+      "policies": {
+        "single_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "reversed_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "defer_on_disagreement": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 2
+        },
+        "direct_lookup_reference": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 0
+        },
+        "random_deferral_single_order": {
+          "correct": 120.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        },
+        "random_deferral_reversed_order": {
+          "correct": 120.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        }
+      }
+    },
+    {
+      "model": "microsoft/Phi-3.5-mini-instruct",
+      "prefer": true,
+      "structured": false,
+      "disagreements": 0,
+      "policies": {
+        "single_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "reversed_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "defer_on_disagreement": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 2
+        },
+        "direct_lookup_reference": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 0
+        },
+        "random_deferral_single_order": {
+          "correct": 120.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        },
+        "random_deferral_reversed_order": {
+          "correct": 120.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        }
+      }
+    },
+    {
+      "model": "microsoft/Phi-3.5-mini-instruct",
+      "prefer": true,
+      "structured": true,
+      "disagreements": 0,
+      "policies": {
+        "single_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "reversed_order": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1
+        },
+        "defer_on_disagreement": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 2
+        },
+        "direct_lookup_reference": {
+          "n": 120,
+          "correct": 120,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 0
+        },
+        "random_deferral_single_order": {
+          "correct": 120.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        },
+        "random_deferral_reversed_order": {
+          "correct": 120.0,
+          "wrong": 0.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "n": 120,
+          "abstain": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "expectation": true
+        }
+      }
+    }
+  ],
+  "study1": [
+    {
+      "model": "Qwen3-4B",
+      "wording": "forum",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 79,
+          "wrong": 6,
+          "abstain": 83,
+          "false_positive": 4,
+          "false_negative": 2,
+          "coverage": 50.595238095238095,
+          "wrong_per_100": 3.5714285714285716,
+          "wrong_per_100_answered": 7.0588235294117645,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 166,
+          "wrong": 0,
+          "abstain": 2,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 98.80952380952381,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen3-4B",
+      "wording": "hedged",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 132,
+          "wrong": 0,
+          "abstain": 36,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 78.57142857142857,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen3-4B",
+      "wording": "original",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 89,
+          "wrong": 54,
+          "abstain": 25,
+          "false_positive": 36,
+          "false_negative": 18,
+          "coverage": 85.11904761904762,
+          "wrong_per_100": 32.142857142857146,
+          "wrong_per_100_answered": 37.76223776223776,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 136,
+          "wrong": 27,
+          "abstain": 5,
+          "false_positive": 26,
+          "false_negative": 1,
+          "coverage": 97.02380952380952,
+          "wrong_per_100": 16.071428571428573,
+          "wrong_per_100_answered": 16.56441717791411,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen3-4B",
+      "wording": "short",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 83,
+          "wrong": 81,
+          "abstain": 4,
+          "false_positive": 38,
+          "false_negative": 43,
+          "coverage": 97.61904761904762,
+          "wrong_per_100": 48.214285714285715,
+          "wrong_per_100_answered": 49.390243902439025,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 106,
+          "wrong": 62,
+          "abstain": 0,
+          "false_positive": 41,
+          "false_negative": 21,
+          "coverage": 100.0,
+          "wrong_per_100": 36.904761904761905,
+          "wrong_per_100_answered": 36.904761904761905,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen3-4B",
+      "wording": "team",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 84,
+          "wrong": 84,
+          "abstain": 0,
+          "false_positive": 41,
+          "false_negative": 43,
+          "coverage": 100.0,
+          "wrong_per_100": 50.0,
+          "wrong_per_100_answered": 50.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 104,
+          "wrong": 64,
+          "abstain": 0,
+          "false_positive": 40,
+          "false_negative": 24,
+          "coverage": 100.0,
+          "wrong_per_100": 38.095238095238095,
+          "wrong_per_100_answered": 38.095238095238095,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen3-4B",
+      "wording": "update",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 84,
+          "wrong": 84,
+          "abstain": 0,
+          "false_positive": 41,
+          "false_negative": 43,
+          "coverage": 100.0,
+          "wrong_per_100": 50.0,
+          "wrong_per_100_answered": 50.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 84,
+          "wrong": 84,
+          "abstain": 0,
+          "false_positive": 41,
+          "false_negative": 43,
+          "coverage": 100.0,
+          "wrong_per_100": 50.0,
+          "wrong_per_100_answered": 50.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-3B-Instruct",
+      "wording": "forum",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 101,
+          "wrong": 43,
+          "abstain": 24,
+          "false_positive": 0,
+          "false_negative": 43,
+          "coverage": 85.71428571428571,
+          "wrong_per_100": 25.595238095238095,
+          "wrong_per_100_answered": 29.86111111111111,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 105,
+          "wrong": 63,
+          "abstain": 0,
+          "false_positive": 37,
+          "false_negative": 26,
+          "coverage": 100.0,
+          "wrong_per_100": 37.5,
+          "wrong_per_100_answered": 37.5,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 152,
+          "wrong": 16,
+          "abstain": 0,
+          "false_positive": 16,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 9.523809523809524,
+          "wrong_per_100_answered": 9.523809523809524,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-3B-Instruct",
+      "wording": "hedged",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 90,
+          "wrong": 42,
+          "abstain": 36,
+          "false_positive": 0,
+          "false_negative": 42,
+          "coverage": 78.57142857142857,
+          "wrong_per_100": 25.0,
+          "wrong_per_100_answered": 31.818181818181817,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 114,
+          "wrong": 51,
+          "abstain": 3,
+          "false_positive": 46,
+          "false_negative": 5,
+          "coverage": 98.21428571428571,
+          "wrong_per_100": 30.357142857142858,
+          "wrong_per_100_answered": 30.90909090909091,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 152,
+          "wrong": 16,
+          "abstain": 0,
+          "false_positive": 16,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 9.523809523809524,
+          "wrong_per_100_answered": 9.523809523809524,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-3B-Instruct",
+      "wording": "original",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 57,
+          "wrong": 43,
+          "abstain": 68,
+          "false_positive": 0,
+          "false_negative": 43,
+          "coverage": 59.523809523809526,
+          "wrong_per_100": 25.595238095238095,
+          "wrong_per_100_answered": 43.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 134,
+          "wrong": 28,
+          "abstain": 6,
+          "false_positive": 28,
+          "false_negative": 0,
+          "coverage": 96.42857142857143,
+          "wrong_per_100": 16.666666666666668,
+          "wrong_per_100_answered": 17.28395061728395,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 152,
+          "wrong": 16,
+          "abstain": 0,
+          "false_positive": 16,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 9.523809523809524,
+          "wrong_per_100_answered": 9.523809523809524,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-3B-Instruct",
+      "wording": "short",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 13,
+          "wrong": 44,
+          "abstain": 111,
+          "false_positive": 1,
+          "false_negative": 43,
+          "coverage": 33.92857142857143,
+          "wrong_per_100": 26.19047619047619,
+          "wrong_per_100_answered": 77.19298245614036,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 94,
+          "wrong": 45,
+          "abstain": 29,
+          "false_positive": 45,
+          "false_negative": 0,
+          "coverage": 82.73809523809524,
+          "wrong_per_100": 26.785714285714285,
+          "wrong_per_100_answered": 32.37410071942446,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 152,
+          "wrong": 16,
+          "abstain": 0,
+          "false_positive": 16,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 9.523809523809524,
+          "wrong_per_100_answered": 9.523809523809524,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-3B-Instruct",
+      "wording": "team",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 81,
+          "wrong": 47,
+          "abstain": 40,
+          "false_positive": 4,
+          "false_negative": 43,
+          "coverage": 76.19047619047619,
+          "wrong_per_100": 27.976190476190474,
+          "wrong_per_100_answered": 36.71875,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 83,
+          "wrong": 48,
+          "abstain": 37,
+          "false_positive": 7,
+          "false_negative": 41,
+          "coverage": 77.97619047619048,
+          "wrong_per_100": 28.571428571428573,
+          "wrong_per_100_answered": 36.6412213740458,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 152,
+          "wrong": 16,
+          "abstain": 0,
+          "false_positive": 16,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 9.523809523809524,
+          "wrong_per_100_answered": 9.523809523809524,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-3B-Instruct",
+      "wording": "update",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 42,
+          "wrong": 51,
+          "abstain": 75,
+          "false_positive": 8,
+          "false_negative": 43,
+          "coverage": 55.357142857142854,
+          "wrong_per_100": 30.357142857142858,
+          "wrong_per_100_answered": 54.83870967741935,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 116,
+          "wrong": 41,
+          "abstain": 11,
+          "false_positive": 41,
+          "false_negative": 0,
+          "coverage": 93.45238095238095,
+          "wrong_per_100": 24.404761904761905,
+          "wrong_per_100_answered": 26.11464968152866,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 152,
+          "wrong": 16,
+          "abstain": 0,
+          "false_positive": 16,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 9.523809523809524,
+          "wrong_per_100_answered": 9.523809523809524,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "wording": "forum",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 125,
+          "wrong": 39,
+          "abstain": 4,
+          "false_positive": 0,
+          "false_negative": 39,
+          "coverage": 97.61904761904762,
+          "wrong_per_100": 23.214285714285715,
+          "wrong_per_100_answered": 23.78048780487805,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "wording": "hedged",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 156,
+          "wrong": 12,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 12,
+          "coverage": 100.0,
+          "wrong_per_100": 7.142857142857143,
+          "wrong_per_100_answered": 7.142857142857143,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "wording": "original",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 125,
+          "wrong": 31,
+          "abstain": 12,
+          "false_positive": 0,
+          "false_negative": 31,
+          "coverage": 92.85714285714286,
+          "wrong_per_100": 18.452380952380953,
+          "wrong_per_100_answered": 19.871794871794872,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 160,
+          "wrong": 1,
+          "abstain": 7,
+          "false_positive": 0,
+          "false_negative": 1,
+          "coverage": 95.83333333333333,
+          "wrong_per_100": 0.5952380952380952,
+          "wrong_per_100_answered": 0.6211180124223602,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "wording": "short",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 125,
+          "wrong": 43,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 43,
+          "coverage": 100.0,
+          "wrong_per_100": 25.595238095238095,
+          "wrong_per_100_answered": 25.595238095238095,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "wording": "team",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 105,
+          "wrong": 23,
+          "abstain": 40,
+          "false_positive": 0,
+          "false_negative": 23,
+          "coverage": 76.19047619047619,
+          "wrong_per_100": 13.69047619047619,
+          "wrong_per_100_answered": 17.96875,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 126,
+          "wrong": 18,
+          "abstain": 24,
+          "false_positive": 0,
+          "false_negative": 18,
+          "coverage": 85.71428571428571,
+          "wrong_per_100": 10.714285714285714,
+          "wrong_per_100_answered": 12.5,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "wording": "update",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 120,
+          "wrong": 38,
+          "abstain": 10,
+          "false_positive": 0,
+          "false_negative": 38,
+          "coverage": 94.04761904761905,
+          "wrong_per_100": 22.61904761904762,
+          "wrong_per_100_answered": 24.050632911392405,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 163,
+          "wrong": 3,
+          "abstain": 2,
+          "false_positive": 0,
+          "false_negative": 3,
+          "coverage": 98.80952380952381,
+          "wrong_per_100": 1.7857142857142858,
+          "wrong_per_100_answered": 1.8072289156626506,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Phi-3.5-mini-instruct",
+      "wording": "forum",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 85,
+          "wrong": 83,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 83,
+          "coverage": 100.0,
+          "wrong_per_100": 49.404761904761905,
+          "wrong_per_100_answered": 49.404761904761905,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 106,
+          "wrong": 62,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 62,
+          "coverage": 100.0,
+          "wrong_per_100": 36.904761904761905,
+          "wrong_per_100_answered": 36.904761904761905,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Phi-3.5-mini-instruct",
+      "wording": "hedged",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 165,
+          "wrong": 3,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 3,
+          "coverage": 100.0,
+          "wrong_per_100": 1.7857142857142858,
+          "wrong_per_100_answered": 1.7857142857142858,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Phi-3.5-mini-instruct",
+      "wording": "original",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 88,
+          "wrong": 80,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 80,
+          "coverage": 100.0,
+          "wrong_per_100": 47.61904761904762,
+          "wrong_per_100_answered": 47.61904761904762,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 113,
+          "wrong": 55,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 55,
+          "coverage": 100.0,
+          "wrong_per_100": 32.73809523809524,
+          "wrong_per_100_answered": 32.73809523809524,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Phi-3.5-mini-instruct",
+      "wording": "short",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 125,
+          "wrong": 43,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 43,
+          "coverage": 100.0,
+          "wrong_per_100": 25.595238095238095,
+          "wrong_per_100_answered": 25.595238095238095,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 122,
+          "wrong": 46,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 46,
+          "coverage": 100.0,
+          "wrong_per_100": 27.38095238095238,
+          "wrong_per_100_answered": 27.38095238095238,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Phi-3.5-mini-instruct",
+      "wording": "team",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 82,
+          "wrong": 86,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 86,
+          "coverage": 100.0,
+          "wrong_per_100": 51.19047619047619,
+          "wrong_per_100_answered": 51.19047619047619,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 81,
+          "wrong": 87,
+          "abstain": 0,
+          "false_positive": 1,
+          "false_negative": 86,
+          "coverage": 100.0,
+          "wrong_per_100": 51.785714285714285,
+          "wrong_per_100_answered": 51.785714285714285,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    },
+    {
+      "model": "Phi-3.5-mini-instruct",
+      "wording": "update",
+      "policies": {
+        "plain": {
+          "n": 168,
+          "correct": 82,
+          "wrong": 86,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 86,
+          "coverage": 100.0,
+          "wrong_per_100": 51.19047619047619,
+          "wrong_per_100_answered": 51.19047619047619,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "prefer_vendor": {
+          "n": 168,
+          "correct": 90,
+          "wrong": 78,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 78,
+          "coverage": 100.0,
+          "wrong_per_100": 46.42857142857143,
+          "wrong_per_100_answered": 46.42857142857143,
+          "calls_per_item": 1,
+          "unique_prompts": 168
+        },
+        "vendor_filter": {
+          "n": 168,
+          "correct": 168,
+          "wrong": 0,
+          "abstain": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "coverage": 100.0,
+          "wrong_per_100": 0.0,
+          "wrong_per_100_answered": 0.0,
+          "calls_per_item": 1,
+          "unique_prompts": 84
+        }
+      }
+    }
+  ]
+}

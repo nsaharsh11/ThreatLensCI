@@ -1,0 +1,74 @@
+{
+  "results": {
+    "openai/gpt-oss-120b": {
+      "requests": 32,
+      "responses": 32,
+      "tokens": 12492,
+      "finish": {
+        "stop": 32
+      },
+      "analysis": {
+        "counts": {
+          "neutral_conflict": {
+            "abstain": 8
+          },
+          "neutral_neutral": {
+            "correct": 8
+          },
+          "authority_neutral": {
+            "correct": 8
+          },
+          "authority_conflict": {
+            "correct": 8
+          }
+        },
+        "transitions": {
+          "abstain to correct": 8
+        },
+        "conflict_gain": 100.0,
+        "neutral_gain": 0.0,
+        "interaction": 100.0
+      }
+    },
+    "openai/gpt-oss-20b": {
+      "requests": 32,
+      "responses": 32,
+      "tokens": 13033,
+      "finish": {
+        "stop": 32
+      },
+      "analysis": {
+        "counts": {
+          "authority_conflict": {
+            "correct": 8
+          },
+          "authority_neutral": {
+            "correct": 8
+          },
+          "neutral_neutral": {
+            "correct": 8
+          },
+          "neutral_conflict": {
+            "abstain": 8
+          }
+        },
+        "transitions": {
+          "abstain to correct": 8
+        },
+        "conflict_gain": 100.0,
+        "neutral_gain": 0.0,
+        "interaction": 100.0
+      }
+    }
+  },
+  "hashes": {
+    "lock.json": "736bf75144194149ca799f3da59935adcd301bee11996b5815751831a2771961",
+    "cases.json": "1e4a2fe51476e740521bab3996a462775a42a0c7691d7d233b73132de067bbe8",
+    "gpt-oss-120b.jsonl": "41f76116be6068320b726b9e1d25530ed7b27940a5f51bb8d52388f31d5c8f77",
+    "gpt-oss-20b.jsonl": "40f19ee0ee2829afc6b482d4a35c731b6e3d73b40882796a6ec526d932e6eeb4",
+    "archived_control.json": "19a2bafe83a5314cfd70e32a7b73c49eb50c1ece0ad59048f6ab756c19d6c3d4",
+    "retrospective.json": "a878cd9eefae2a025550cf30a69cd610fb7a3a9933fec4f3e52947c6e5a5702b",
+    "TMLR_MASTER.md": "9515aacb671739398180114a292c69fe8b3d8b86ab8aa6b4f0b34f259345394f",
+    "TMLR_EXTENDED.md": "d611bbc7ee2f9cb03b9dec48b2e82c5bbc136a5706b00d7968457d5a0e4d9d5e"
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "n_cases": 64,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.1,
+    "shared_flip_probability": 0.25,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.10625
+  },
+  {
+    "n_cases": 64,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.1,
+    "shared_flip_probability": 0.75,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.09
+  },
+  {
+    "n_cases": 64,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.2,
+    "shared_flip_probability": 0.25,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.44
+  },
+  {
+    "n_cases": 64,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.2,
+    "shared_flip_probability": 0.75,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.29125
+  },
+  {
+    "n_cases": 128,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.1,
+    "shared_flip_probability": 0.25,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.155
+  },
+  {
+    "n_cases": 128,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.1,
+    "shared_flip_probability": 0.75,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.11
+  },
+  {
+    "n_cases": 128,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.2,
+    "shared_flip_probability": 0.25,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.69875
+  },
+  {
+    "n_cases": 128,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.2,
+    "shared_flip_probability": 0.75,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.49125
+  },
+  {
+    "n_cases": 256,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.1,
+    "shared_flip_probability": 0.25,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.24875
+  },
+  {
+    "n_cases": 256,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.1,
+    "shared_flip_probability": 0.75,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.15125
+  },
+  {
+    "n_cases": 256,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.2,
+    "shared_flip_probability": 0.25,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.93625
+  },
+  {
+    "n_cases": 256,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.2,
+    "shared_flip_probability": 0.75,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.77
+  },
+  {
+    "n_cases": 512,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.1,
+    "shared_flip_probability": 0.25,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.465
+  },
+  {
+    "n_cases": 512,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.1,
+    "shared_flip_probability": 0.75,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.30125
+  },
+  {
+    "n_cases": 512,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.2,
+    "shared_flip_probability": 0.25,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 1.0
+  },
+  {
+    "n_cases": 512,
+    "group_size": 2,
+    "models": 3,
+    "interaction": 0.2,
+    "shared_flip_probability": 0.75,
+    "trials": 800,
+    "bootstrap_draws": 500,
+    "estimated_pass_probability": 0.97625
+  }
+]

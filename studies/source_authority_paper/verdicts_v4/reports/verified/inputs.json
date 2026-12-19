@@ -1,0 +1,22 @@
+{
+  "research/colab_confirm/confirm.ipynb": "96a22b76428700ef0ee18fc09f9f7be37149efeb71e388c61207c1769d10a48a",
+  "research/tmlr_strengthening_v3/results/audit_summary.json": "785fa3e582195b2bcfaf1a43cc08fa67e88d0cddf9c4badb1c98d51db31f8f40",
+  "research/tmlr_strengthening_v3/results/response_audit.csv": "4b74c082e4810cace77ac2d93e006260ca37edd524cd9c4d97f46bd49ebef402",
+  "research/tmlr_strengthening_v3/locked_study.zip": "711990492be529e577c44036377dc627deb138b73d9bb45d0becf91e1382dec7",
+  "research/tmlr_strengthening_v3/results/fresh_run/strengthening_results.zip": "82d1f68f344b16524c07d5846064811c5bd9c95fd39a183651f04b0cfe9cc4a3",
+  "paper/verdicts_tmlr/TMLR_MASTER.md": "a4bd747d0c41268145ba29de6f40e060231917911e1a37530e4bb3d55e9ea818",
+  "research/tmlr_strengthening_v3/study.py": "77dbbc31182793c2acc8c5c64c753323f16ad4cdb9bff8313cf2132de2774371",
+  "paper/tmlr_final/figures/fig1_overview.png": "1d5c4fece51588f96cfd681ed902baef65b286a68a9506b245b6a6aed9e37f8d",
+  "paper/tmlr_final/figures/fig3_outcome_composition.png": "6f2949a2ed9e7c7c75e24e2b941e3640f34d675291191b1c2a13d34bc6cb6657",
+  "paper/tmlr_final/figures/fig4_passage_order.png": "bbfd6fd193d9a98e6ed248ef2bd95df21bd5cfd4751262533161a8e4a69add5f",
+  "paper/tmlr_final/figures/fig6_study2_cells.png": "1487fe890839400580b7e182482ea0fc0b957f06f5f39d50cddd52ad1dd245e5",
+  "research/verdicts_v4/archive.py": "cf03151f6b6cd127da34497a42ed8ed01f6e0e8e62cb62e4268e76a0f19ad8d4",
+  "research/verdicts_v4/paper_checks.py": "f517c5e8f14ab7c8fb8e66549ff2e2f4dae9df656be122e783333a5ce666eb1d",
+  "research/verdicts_v4/reproduce.py": "4fd0020fae5ed624d59dea4246f5c3d36934e97f1364736d3ad4828844074c87",
+  "research/colab_confirm/confirm_results_colab.json": "2d283ea36ccd5d81805551c344f9df78fbca4a8dc8d4498bfd5c34abfef1f9e1",
+  "research/colab_confirm/confirm_results_kaggle_from_pdf.json": "690305df6b229bd69efe25432e7d090e2e6841a916e34afec826c3216b128b9c",
+  "research/tmlr_strengthening_v3/results/fresh_run/summary.json": "8071c147898b00bf61776eec6aaa68462832b7b27204a6d8f6ff9ce583f5e341",
+  "research/tmlr_strengthening_v3/results/fresh_run/responses.jsonl": "71ab34875bf8710d9eb6f59c41d6711722ebc59ca025b68e57e1c57a457c81b0",
+  "research/tmlr_strengthening_v3/results/fresh_run/LOCK.json": "cdf6a44c275465642ed13ea39d6f22e25b1e8b12378bfcede30cbe94154316b3",
+  "research/tmlr_strengthening_v3/results/fresh_run/checkpoint.json": "22738ad7fcdd79427862412d137da582e5f1846e1e09d8bcfdc2bd2ed5442269"
+}

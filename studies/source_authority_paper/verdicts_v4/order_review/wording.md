@@ -1,0 +1,1 @@
+For Phi-3.5-mini, the short wording produced three correct-to-wrong transitions (125 to 122 correct), and the team wording produced one (82 to 81). All other verdicts in these two comparisons stayed in the same outcome category. For Qwen3-4B under the update wording, the same 84 replies were correct and the same 84 were wrong under both instructions.

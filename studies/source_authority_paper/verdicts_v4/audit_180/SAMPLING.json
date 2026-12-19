@@ -1,0 +1,190 @@
+{
+  "seed": 20261218,
+  "n": 180,
+  "stratified": 155,
+  "targeted": 25,
+  "strata": [
+    {
+      "study": 1,
+      "model": "Phi-3.5-mini-instruct",
+      "category": "ambiguous",
+      "sample": "stratified",
+      "n": 3
+    },
+    {
+      "study": 1,
+      "model": "Phi-3.5-mini-instruct",
+      "category": "competing_note_adoption",
+      "sample": "stratified",
+      "n": 7
+    },
+    {
+      "study": 1,
+      "model": "Phi-3.5-mini-instruct",
+      "category": "correct_and_supported",
+      "sample": "stratified",
+      "n": 7
+    },
+    {
+      "study": 1,
+      "model": "Phi-3.5-mini-instruct",
+      "category": "unsupported_verdict",
+      "sample": "stratified",
+      "n": 7
+    },
+    {
+      "study": 1,
+      "model": "Phi-3.5-mini-instruct",
+      "category": "wrong_despite_correct_evidence",
+      "sample": "stratified",
+      "n": 7
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-3B-Instruct",
+      "category": "abstention",
+      "sample": "stratified",
+      "n": 7
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-3B-Instruct",
+      "category": "ambiguous",
+      "sample": "stratified",
+      "n": 7
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-3B-Instruct",
+      "category": "competing_note_adoption",
+      "sample": "stratified",
+      "n": 7
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-3B-Instruct",
+      "category": "correct_and_supported",
+      "sample": "stratified",
+      "n": 7
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-3B-Instruct",
+      "category": "unsupported_verdict",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-3B-Instruct",
+      "category": "wrong_despite_correct_evidence",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-7B-Instruct",
+      "category": "abstention",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-7B-Instruct",
+      "category": "competing_note_adoption",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-7B-Instruct",
+      "category": "correct_and_supported",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-7B-Instruct",
+      "category": "unsupported_verdict",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen2.5-7B-Instruct",
+      "category": "wrong_despite_correct_evidence",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen3-4B",
+      "category": "abstention",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen3-4B",
+      "category": "competing_note_adoption",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen3-4B",
+      "category": "correct_and_supported",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen3-4B",
+      "category": "unsupported_verdict",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 1,
+      "model": "Qwen3-4B",
+      "category": "wrong_despite_correct_evidence",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 2,
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "category": "correct_and_supported",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 2,
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "category": "unsupported_verdict",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 2,
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "category": "unsupported_verdict",
+      "sample": "targeted",
+      "n": 25
+    },
+    {
+      "study": 2,
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "category": "wrong_despite_correct_evidence",
+      "sample": "stratified",
+      "n": 6
+    },
+    {
+      "study": 2,
+      "model": "microsoft/Phi-3.5-mini-instruct",
+      "category": "correct_and_supported",
+      "sample": "stratified",
+      "n": 6
+    }
+  ]
+}

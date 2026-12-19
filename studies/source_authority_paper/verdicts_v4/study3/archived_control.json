@@ -1,0 +1,46 @@
+{
+  "Qwen3-4B": {
+    "gains_pp": {
+      "conflict": 21.1,
+      "neutral": 0
+    },
+    "interaction_pp_and_95_interval": [
+      21.1,
+      19.0,
+      23.5
+    ]
+  },
+  "Qwen2.5-3B-Instruct": {
+    "gains_pp": {
+      "conflict": 26.0,
+      "neutral": -19.0
+    },
+    "interaction_pp_and_95_interval": [
+      45.0,
+      39.2,
+      51.5
+    ]
+  },
+  "Qwen2.5-7B-Instruct": {
+    "gains_pp": {
+      "conflict": 19.5,
+      "neutral": 0
+    },
+    "interaction_pp_and_95_interval": [
+      19.5,
+      15.2,
+      24.5
+    ]
+  },
+  "Phi-3.5-mini-instruct": {
+    "gains_pp": {
+      "conflict": 5.3,
+      "neutral": 0
+    },
+    "interaction_pp_and_95_interval": [
+      5.3,
+      3.4,
+      7.3
+    ]
+  }
+}

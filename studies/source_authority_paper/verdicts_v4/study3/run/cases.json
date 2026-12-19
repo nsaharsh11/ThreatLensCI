@@ -1,0 +1,110 @@
+[
+  {
+    "item_id": "52c3c3375dd3de934eef",
+    "cve": "CVE-2026-96675",
+    "product": "alsa-lib on Red Hat Enterprise Linux 6",
+    "revision_date": "2026-12-12T05:07:43+00:00",
+    "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-96675.json",
+    "source_sha256": "454b2bf8d9f62f171b7366e560e360630ced21ebb2a466b5c16310007ca4b03d",
+    "status": "AFFECTED",
+    "versions": [
+      {
+        "status": "AFFECTED",
+        "product_id": "red_hat_enterprise_linux_6:alsa-lib.src",
+        "canonical_product": "alsa-lib.src as a component of Red Hat Enterprise Linux 6",
+        "explicit_src_suffix": true,
+        "relationship_pointer": "/product_tree/relationships/17/full_product_name",
+        "status_pointer": "/vulnerabilities/0/product_status/known_affected/4"
+      }
+    ],
+    "group": "alsa-lib",
+    "query_date": "2026-12-18"
+  },
+  {
+    "item_id": "12ee5742fc7ba0bb2c15",
+    "cve": "CVE-2026-4948",
+    "product": "firewalld on Red Hat Enterprise Linux 7",
+    "revision_date": "2026-11-26T22:03:31+00:00",
+    "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-4948.json",
+    "source_sha256": "dd9a71b06b61760720452143526f808a166a8cc805147aa606919dba6fa6a924",
+    "status": "AFFECTED",
+    "versions": [
+      {
+        "status": "AFFECTED",
+        "product_id": "red_hat_enterprise_linux_7:firewalld",
+        "canonical_product": "firewalld as a component of Red Hat Enterprise Linux 7",
+        "explicit_src_suffix": false,
+        "relationship_pointer": "/product_tree/relationships/32/full_product_name",
+        "status_pointer": "/vulnerabilities/0/product_status/known_affected/2"
+      },
+      {
+        "status": "AFFECTED",
+        "product_id": "red_hat_enterprise_linux_7:firewalld.src",
+        "canonical_product": "firewalld.src as a component of Red Hat Enterprise Linux 7",
+        "explicit_src_suffix": true,
+        "relationship_pointer": "/product_tree/relationships/34/full_product_name",
+        "status_pointer": "/vulnerabilities/0/product_status/known_affected/4"
+      }
+    ],
+    "group": "firewalld",
+    "query_date": "2026-12-18"
+  },
+  {
+    "item_id": "4eeccef822af38f1dd45",
+    "cve": "CVE-2026-84233",
+    "product": "rpm on Red Hat Enterprise Linux 6",
+    "revision_date": "2026-12-10T08:48:45+00:00",
+    "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-84233.json",
+    "source_sha256": "f12387dc9247eeb3fd775bae8426e32b83b6741aa40a28013820dfdd6f2ef6d8",
+    "status": "NOT_AFFECTED",
+    "versions": [
+      {
+        "status": "NOT_AFFECTED",
+        "product_id": "red_hat_enterprise_linux_6:rpm",
+        "canonical_product": "rpm as a component of Red Hat Enterprise Linux 6",
+        "explicit_src_suffix": false,
+        "relationship_pointer": "/product_tree/relationships/632/full_product_name",
+        "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+      },
+      {
+        "status": "NOT_AFFECTED",
+        "product_id": "red_hat_enterprise_linux_6:rpm.src",
+        "canonical_product": "rpm.src as a component of Red Hat Enterprise Linux 6",
+        "explicit_src_suffix": true,
+        "relationship_pointer": "/product_tree/relationships/639/full_product_name",
+        "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/7"
+      }
+    ],
+    "group": "rpm",
+    "query_date": "2026-12-18"
+  },
+  {
+    "item_id": "9873d4dd54e70481781f",
+    "cve": "CVE-2026-115327",
+    "product": "libyang on Red Hat Enterprise Linux 8",
+    "revision_date": "2026-11-24T09:56:41+00:00",
+    "source_url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-115327.json",
+    "source_sha256": "59901ebeafacfe43e8beda252ad4b105c5b3561d7330758cc856ea70b372993c",
+    "status": "NOT_AFFECTED",
+    "versions": [
+      {
+        "status": "NOT_AFFECTED",
+        "product_id": "red_hat_enterprise_linux_8:libyang",
+        "canonical_product": "libyang as a component of Red Hat Enterprise Linux 8",
+        "explicit_src_suffix": false,
+        "relationship_pointer": "/product_tree/relationships/4/full_product_name",
+        "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/0"
+      },
+      {
+        "status": "NOT_AFFECTED",
+        "product_id": "red_hat_enterprise_linux_8:libyang.src",
+        "canonical_product": "libyang.src as a component of Red Hat Enterprise Linux 8",
+        "explicit_src_suffix": true,
+        "relationship_pointer": "/product_tree/relationships/5/full_product_name",
+        "status_pointer": "/vulnerabilities/0/product_status/known_not_affected/1"
+      }
+    ],
+    "group": "libyang",
+    "query_date": "2026-12-18"
+  }
+]

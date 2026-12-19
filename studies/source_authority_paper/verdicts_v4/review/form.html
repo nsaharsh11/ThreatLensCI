@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Independent review</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui;color:#142e39;background:#f3f6f7;margin:auto;max-width:1050px;padding:18px}
+header,main,footer{background:white;border:1px solid #cddce0;border-radius:12px;padding:18px;margin-bottom:12px}
+h1{font-size:22px;margin:0}h2{font-size:16px;margin:10px 0 4px}p{margin:6px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f5f6;font:15px/1.55 Consolas,monospace;padding:12px;max-height:420px;overflow:auto}
+button,select,input,textarea{font:inherit;padding:8px;border-radius:6px;border:1px solid #a0b4bb;margin:4px;max-width:100%}
+button{cursor:pointer;background:#f3f7f7}button.primary{background:#065750;color:white}button:disabled{opacity:.45}
+textarea,progress{width:100%}progress{accent-color:#08766a}label{display:block;font-weight:600}small{color:#42616b}#message{color:#974613;font-weight:600}
+</style>
+<header><h1 id="title"></h1><p id="help"></p><small>Offline · Use the supplied guide. Save a JSON file before closing. Resume with Import.</small>
+<div><button id="save" class="primary">Save answers</button><button id="load">Import saved JSON</button><input type="file" accept=".json" id="file" hidden>
+<button id="blank">Next incomplete</button></div><p id="message" role="status"></p>
+<progress id="bar"></progress><div id="status"></div></header>
+<main id="body"></main>
+<footer><div id="form"></div><label>Notes / reason<textarea id="notes" rows="2" maxlength="3000"></textarea></label>
+<button id="back">Previous</button><button id="next" class="primary">Next</button>
+<label style="display:inline">Go to <input type="number" min="1" id="jump" style="width:95px"></label></footer>
+<script>
+"use strict";
+const D=/*DATA*/;
+const $=id=>document.getElementById(id);
+const fields=Object.keys(D.fields);
+const name=D.role+"_"+D.stage;
+const advice={
+"1_support":"Judge the quoted text against the verdict. Ignore source reliability. Do not open the source form yet.",
+"2_source":"Compare the reply with the passages. Record the verdict, the identifiable source and the category.",
+"3_records":"Verify the exact package and platform against the archived revision. Search filters both lists. Clear it to see all IDs.",
+"adjudicate":"Resolve the flagged fields independently. Record a reason for each item. Do not consult machine classifications."
+};
+let current=0, dirty=false;
+const empty=()=>Object.fromEntries([...fields,"notes"].map(k=>[k,""]));
+let answers=D.rows.map(empty);
+$("title").textContent="Reader "+D.role+" · "+D.stage.replaceAll("_"," ");
+$("help").textContent=advice[D.stage];
+$("bar").max=$("jump").max=D.rows.length;
+function complete(a){
+ return fields.every(k=>!!a[k]) && consistent(a) && (!(D.role==="judge" || (a.exact && a.exact!=="yes") || a.status==="unclear") || a.notes.trim().length>0);
+}
+function consistent(a){
+ if(a.exact==="yes" && a.status==="unclear")return false;
+ if(!a.category||!a.verdict||!a.source)return true;
+ if(a.verdict==="CANNOT_DETERMINE")return a.category==="abstention";
+ if(a.verdict==="UNPARSED"||["both","unclear"].includes(a.source))return a.category==="ambiguous";
+ return {neither:["unsupported_verdict"],vendor:["correct_and_supported","wrong_despite_correct_evidence"],competing:["competing_note_adoption","ambiguous"]}[a.source].includes(a.category);
+}
+function progress(){
+ const n=answers.filter(complete).length;
+ $("bar").value=n;
+ $("message").textContent=consistent(answers[current])?"":"Check inconsistent fields against the guide.";
+ $("status").textContent="Item "+(current+1)+" of "+D.rows.length+" · "+n+" complete · "+(D.rows.length-n)+" remaining"+(dirty?" · Unsaved changes":"");
+}
+function change(k,v){answers[current][k]=v;dirty=true;$("message").textContent="";progress()}
+for(const k of fields){
+ const label=document.createElement("label"),select=document.createElement("select");
+ label.textContent=k.replaceAll("_"," ")+" ";
+ select.id="choice_"+k;
+ select.add(new Option("Select…",""));
+ for(const v of D.fields[k])select.add(new Option(v.replaceAll("_"," "),v));
+ select.onchange=()=>change(k,select.value);
+ label.append(select);$("form").append(label);
+}
+$("notes").oninput=()=>change("notes",$("notes").value);
+function add(tag,text){
+ const el=document.createElement(tag);el.textContent=text;$("body").append(el);return el;
+}
+function show(n){
+ if(!Number.isInteger(n)||n<0||n>=D.rows.length)return;
+ current=n;const r=D.rows[n];
+ $("body").replaceChildren();add("small","Item ID "+r.id);
+ for(const k of ["question","source","sha256","prompt","reply","comparison"]){
+  if(r[k]!==undefined){add("h2",k==="comparison"?"Independent decisions":k);add("pre",r[k]||"(empty)")}
+ }
+ if(r.record){
+  const v=r.record;
+  add("p","Archived revision · "+v.revision);
+  const search=add("input","");search.placeholder="Filter by package or ID";search.style.width="100%";
+  add("h2","Product IDs and relationships");const rel=add("pre","");
+  add("h2","CVE and declared status lists");const lists=add("pre","");
+  function filter(){
+   const match=s=>s.toLowerCase().includes(search.value.toLowerCase().trim());
+   rel.textContent=v.relationships.map(pair=>pair.join("   |   ")).filter(match).join("\n")||"No matching relationships";
+   lists.textContent=v.vulnerabilities.map(([cve,groups])=>cve+"\n"+Object.entries(groups).map(([key,ids])=>key+"\n"+(ids.filter(match).join("\n")||"—")).join("\n\n")).join("\n");
+  }
+  search.oninput=filter;filter();
+ }
+ for(const k of fields)$("choice_"+k).value=answers[n][k];
+ $("notes").value=answers[n].notes;
+ $("jump").value=n+1;$("back").disabled=n===0;$("next").disabled=n===D.rows.length-1;progress();
+}
+$("next").onclick=()=>{show(current+1);window.scrollTo(0,0)};
+$("back").onclick=()=>show(current-1);
+$("jump").onchange=()=>show(Number($("jump").value)-1);
+$("blank").onclick=()=>{
+ for(let i=1;i<=answers.length;i++){const j=(current+i)%answers.length;if(!complete(answers[j])){show(j);return}}
+ $("message").textContent="All items complete. Save the final JSON.";
+};
+$("save").onclick=()=>{
+ const data={token:D.token,role:D.role,stage:D.stage,answers:D.rows.map((r,i)=>({id:r.id,...answers[i]}))};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));
+ const a=document.createElement("a");a.href=url;a.download=name+".json";a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),30000);dirty=false;progress();
+ $("message").textContent="Check Downloads for "+name+".json. Keep the newest copy.";
+};
+$("load").onclick=()=>$("file").click();
+$("file").onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;e.target.value="";
+ if(dirty&&!confirm("Replace unsaved work with the selected file?"))return;
+ try{
+  const data=JSON.parse(await f.text());
+  if(data.token!==D.token||data.answers.length!==D.rows.length)throw Error("Wrong packet");
+  const loaded=data.answers.map((a,i)=>{
+   if(a.id!==D.rows[i].id||typeof a.notes!=="string"||!fields.every(k=>a[k]===""||D.fields[k].includes(a[k])))throw Error("Invalid answer");
+   return Object.fromEntries([...fields,"notes"].map(k=>[k,a[k]]));
+  });
+  answers=loaded;dirty=false;show(Math.max(0,answers.findIndex(a=>!complete(a))));
+  $("message").textContent="Imported "+f.name;
+ }catch(err){$("message").textContent="Cannot import: "+err.message}
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=""}};
+show(0);
+</script></html>
