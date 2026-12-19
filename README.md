@@ -34,6 +34,44 @@ Across **4 empirical tracks**, **17,000+ archived LLM replies**, and **2,880 ret
 
 ## Observed Results Across Tracks
 
+### Track C · Latest paired-decision analysis
+
+On the 84-case Study 1 archive, Qwen3-4B scored 496/504 with the vendor first and 55/504 with the note first. The authority instruction narrowed the order gap from 87.5 to 48.4 percentage points. The change was −39.1 pp (95% package-group bootstrap interval [−43.5, −35.0]). Phi-3.5-mini's gap widened by 9.7 pp [6.1, 13.8]. The replay reports all four models and paired transitions.
+
+For Qwen2.5-3B, the instruction changed 183 wrong verdicts to correct and 196 abstentions to correct. It also changed 101 correct verdicts and 92 abstentions to wrong. Correct answers rose from 384 to 646 out of 1,008 presentations, while wrong answers rose from 270 to 276.
+
+A separate exploratory 40-reply single-reader check matched the automated source labels on 18/40 replies. The reader knew the study and 33 items were presented in abbreviated chat form. This selected sample cannot establish population-wide accuracy or inter-reader reliability.
+
+### Run the code step by step
+
+1. Install Git and Python 3.12. Install Node.js 20 for the full selector checks.
+2. Clone the repository and enter it.
+
+   ```sh
+   git clone https://github.com/nsaharsh11/ThreatLensCI.git
+   cd ThreatLensCI
+   ```
+
+3. Replay the paired Study 1 analysis. This uses the frozen local archives.
+
+   ```sh
+   python -B studies/source_authority/paired_decisions.py
+   ```
+
+4. Run its regression tests.
+
+   ```sh
+   python -B -m unittest tests.test_paired_decisions -v
+   ```
+
+5. Run the complete offline verification suite.
+
+   ```sh
+   python -B verify_all.py
+   ```
+
+The paired replay uses the Python standard library. The full suite also invokes Node.js checks. Successful verification ends with "ALL VERIFICATION CHECKS PASSED". The replay uses archived decisions and does not request model API keys.
+
 ### Track C · Study 2: Verdict–Evidence Contradictions (`120` fresh Red Hat VEX cases, `1,920` replies)
 
 Even with a single authoritative Red Hat record in context and **no competing note**, adding a *"follow the vendor"* prompt instruction caused `Qwen2.5-3B-Instruct` (prose, original label order) to flip **all `60/60` `NOT_AFFECTED` cases** to `AFFECTED`—*while quoting the vendor's exact `"not affected"` sentence*. Reversing label order eliminated the effect (**−30.8 pp**), and `Phi-3.5-mini-instruct` scored **120/120** (`0.0 pp`), isolating the failure to small-model label-position sensitivity rather than deliberate authority reasoning.
