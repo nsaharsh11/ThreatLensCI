@@ -3,6 +3,7 @@
 *.png binary
 *.pdf binary
 *.jsonl -text
+studies/quorum_poisoning/generator_gate/outputs_qwen-qwen3-8-27b.jsonl text eol=crlf
 studies/retrieval_audit/confirmation_analysis.json -text
 studies/retrieval_audit/EVIDENCE_LOCK.json -text
 studies/retrieval_audit/demo/*.js -text
